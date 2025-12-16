@@ -1,0 +1,32 @@
+[13-12-25 19:31:46.956][info] Start chat server initialization....
+[13-12-25 19:31:46.961][info] General chat has id = 0.
+[13-12-25 19:31:46.961][info] Say chat has id = 1.
+[13-12-25 19:31:46.961][info] Shout chat has id = 2.
+[13-12-25 19:31:46.961][info] Radio chat has id = 3.
+[13-12-25 19:31:46.961][info] Admin chat has id = 4.
+[13-12-25 19:31:46.961][info] Server chat has id = 5.
+[13-12-25 19:31:46.961][info] Chat server successfully initialized.
+[13-12-25 19:45:57.524][info] Player with id = '4' tries to connect.
+[13-12-25 19:45:57.524][info] Adding player '4' to chat server.
+[13-12-25 19:45:57.528][info] Player joined to default chats.
+[13-12-25 19:45:57.528][info] Player 4(4) joined to chat server successfully.
+[13-12-25 19:54:11.579][info] Player with id = '0' tries to connect.
+[13-12-25 19:54:11.579][info] Adding player '0' to chat server.
+[13-12-25 19:54:11.579][info] Player joined to default chats.
+[13-12-25 19:54:11.579][info] Player 0(0) joined to chat server successfully.
+[13-12-25 20:03:30.797][info] Player 4 disconnecting....
+[13-12-25 20:03:30.797][info] Disconnecting player 4 finished.
+[13-12-25 20:03:30.797][info] Player 4 disconnecting....
+[13-12-25 20:03:30.797][info] Disconnecting player 4 finished.
+[13-12-25 20:11:45.861][info] Player with id = '4' tries to connect.
+[13-12-25 20:11:45.861][info] Adding player '4' to chat server.
+[13-12-25 20:11:45.861][info] Player joined to default chats.
+[13-12-25 20:11:45.861][info] Player 4(4) joined to chat server successfully.
+[13-12-25 20:17:25.184][info] Player 4 disconnecting....
+[13-12-25 20:17:25.185][info] Disconnecting player 4 finished.
+[13-12-25 20:17:25.185][info] Player 4 disconnecting....
+[13-12-25 20:17:25.185][info] Disconnecting player 4 finished.
+[13-12-25 20:19:02.269][info] Player 0 disconnecting....
+[13-12-25 20:19:02.269][info] Disconnecting player 0 finished.
+[13-12-25 20:19:02.269][info] Player 0 disconnecting....
+[13-12-25 20:19:02.270][info] Disconnecting player 0 finished.

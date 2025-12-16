@@ -1,0 +1,4 @@
+[16-12-25 15:53:45.988] 76561198071592324 "carlinho" added IsoObject (fencing_damaged_01_124) at 11717.0,6737.0,0.0.
+[16-12-25 15:56:05.035] 76561198071592324 "carlinho" added IsoObject (fencing_damaged_01_124) at 11719.0,6737.0,0.0.
+[16-12-25 15:56:05.040] 76561198071592324 "carlinho" added IsoObject (fencing_damaged_01_124) at 11718.0,6737.0,0.0.
+[16-12-25 15:56:35.880] 76561198071592324 "carlinho" added IsoObject (fencing_damaged_01_126) at 11714.0,6734.0,0.0.

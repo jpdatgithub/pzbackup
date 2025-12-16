@@ -1,0 +1,67 @@
+[14-12-25 23:15:40.432][LOG] Safety: "Sarinha" (11134,6853,0) restore true.
+[14-12-25 23:40:05.576][LOG] Safety: "Holanda" (11239,6840,0) restore true.
+[14-12-25 23:40:10.689][INFO] Combat: "Holanda" (11239,6840,0) hit "Holanda" (11239,6841,0) weapon="zombie" damage=-1.000000.
+[14-12-25 23:40:12.370][INFO] Combat: "Holanda" (11238,6841,0) hit "Holanda" (11239,6841,0) weapon="zombie" damage=-1.000000.
+[14-12-25 23:40:12.470][INFO] Combat: "Holanda" (11239,6840,0) hit "Holanda" (11239,6841,0) weapon="zombie" damage=-1.000000.
+[14-12-25 23:40:47.457][LOG] Safety: "Sarinha" (11138,6854,1) store true.
+[14-12-25 23:48:31.123][LOG] Safety: "alvaroadv" (11245,6830,1) restore true.
+[14-12-25 23:50:42.104][INFO] Combat: "alvaroadv" (11242,6835,0) hit "alvaroadv" (11243,6834,0) weapon="zombie" damage=-1.000000.
+[14-12-25 23:50:42.132][INFO] Combat: "alvaroadv" (11243,6833,0) hit "alvaroadv" (11243,6834,0) weapon="zombie" damage=-1.000000.
+[14-12-25 23:50:42.706][INFO] Combat: "alvaroadv" (11244,6833,0) hit "alvaroadv" (11243,6834,0) weapon="zombie" damage=-1.000000.
+[14-12-25 23:58:40.774][LOG] Safety: "alvaroadv" (11494,6702,0) restore true.
+[15-12-25 00:33:41.266][LOG] Safety: "Pilantra" (10992,6729,0) restore true.
+[15-12-25 00:46:26.421][LOG] Safety: "Mabel" (11138,6851,1) restore true.
+[15-12-25 00:51:11.053][LOG] Safety: "Mabel" (11140,6853,0) store true.
+[15-12-25 00:52:40.688][LOG] Safety: "Mabel" (11140,6853,0) restore true.
+[15-12-25 00:59:58.519][LOG] Safety: "Mabel" (11139,6853,0) store true.
+[15-12-25 01:02:54.733][LOG] Safety: "Pilantra" (11138,6852,0) store true.
+[15-12-25 01:04:11.529][LOG] Safety: "Mabel" (11139,6853,0) restore true.
+[15-12-25 01:21:40.605][LOG] Safety: "Pilantra" (11138,6852,0) restore true.
+[15-12-25 01:48:31.500][LOG] Safety: "carlinho" (11759,6684,0) restore true.
+[15-12-25 01:50:24.970][LOG] Safety: "Mabel" (10739,7001,0) store true.
+[15-12-25 01:51:48.193][LOG] Safety: "Mabel" (10739,7001,0) restore true.
+[15-12-25 01:56:55.199][LOG] Safety: "alvaroadv" (10742,6999,0) store true.
+[15-12-25 02:03:58.879][LOG] Safety: "carlinho" (11139,6853,0) set true.
+[15-12-25 02:04:02.131][LOG] Safety: "carlinho" (11139,6853,0) set false.
+[15-12-25 02:04:05.545][LOG] Safety: "carlinho" (11139,6853,0) set true.
+[15-12-25 02:04:52.572][LOG] Safety: "carlinho" (11138,6850,0) set false.
+[15-12-25 02:27:11.324][INFO] Combat: "carlinho" (11919,6953,0) hit "carlinho" (11919,6952,0) weapon="zombie" damage=-1.000000.
+[15-12-25 02:27:13.469][INFO] Combat: "carlinho" (11919,6952,0) hit "carlinho" (11920,6952,0) weapon="zombie" damage=-1.000000.
+[15-12-25 02:27:14.206][INFO] Combat: "carlinho" (11919,6953,0) hit "carlinho" (11920,6952,0) weapon="zombie" damage=-1.000000.
+[15-12-25 02:28:01.560][INFO] Combat: "carlinho" (11919,6944,0) hit "carlinho" (11919,6944,0) weapon="zombie" damage=-1.000000.
+[15-12-25 02:28:02.890][INFO] Combat: "carlinho" (11919,6944,0) hit "carlinho" (11919,6944,0) weapon="zombie" damage=-1.000000.
+[15-12-25 02:33:15.179][INFO] Combat: "carlinho" (11873,6959,0) hit "carlinho" (11873,6958,0) weapon="zombie" damage=-1.000000.
+[15-12-25 02:38:29.987][INFO] Combat: "carlinho" (12016,6872,0) hit "carlinho" (12016,6871,0) weapon="zombie" damage=-1.000000.
+[15-12-25 02:38:48.852][INFO] Combat: "carlinho" (12016,6870,0) hit "carlinho" (12016,6870,0) weapon="zombie" damage=-1.000000.
+[15-12-25 02:38:49.902][INFO] Combat: "carlinho" (12016,6870,0) hit "carlinho" (12016,6870,0) weapon="zombie" damage=-1.000000.
+[15-12-25 02:38:51.117][INFO] Combat: "carlinho" (12016,6870,0) hit "carlinho" (12016,6870,0) weapon="zombie" damage=-1.000000.
+[15-12-25 02:38:51.185][INFO] Combat: "carlinho" (12016,6870,0) hit "carlinho" (12016,6870,0) weapon="zombie" damage=-1.000000.
+[15-12-25 02:38:52.485][INFO] Combat: "carlinho" (12016,6870,0) hit "carlinho" (12016,6870,0) weapon="zombie" damage=-1.000000.
+[15-12-25 02:38:55.768][INFO] Combat: "carlinho" (12019,6870,0) hit "carlinho" (12019,6870,0) weapon="zombie" damage=-1.000000.
+[15-12-25 03:51:10.232][LOG] Safety: "Pilantra" (11133,6849,0) store true.
+[15-12-25 04:09:43.468][LOG] Safety: "Mabel" (11141,6851,0) store true.
+[15-12-25 04:15:25.075][LOG] Safety: "Mabel" (11141,6851,0) restore true.
+[15-12-25 04:18:56.632][INFO] Combat: "Mabel" (12028,6877,0) hit "Mabel" (12027,6877,0) weapon="zombie" damage=-1.000000.
+[15-12-25 04:49:59.461][LOG] Safety: "drkbraw" (10942,9373,0) restore true.
+[15-12-25 04:52:25.883][INFO] Combat: "drkbraw" (10942,9371,0) hit "drkbraw" (10942,9371,0) weapon="zombie" damage=-1.000000.
+[15-12-25 04:55:38.012][INFO] Combat: "drkbraw" (10872,9488,0) hit "drkbraw" (10872,9491,0) weapon="zombie" damage=-1.000000.
+[15-12-25 04:55:39.392][INFO] Combat: "drkbraw" (10872,9487,0) hit "drkbraw" (10872,9491,0) weapon="zombie" damage=-1.000000.
+[15-12-25 04:55:39.792][INFO] Combat: "drkbraw" (10872,9491,0) hit "drkbraw" (10872,9491,0) weapon="zombie" damage=-1.000000.
+[15-12-25 04:55:40.208][INFO] Combat: "drkbraw" (10872,9490,0) hit "drkbraw" (10872,9491,0) weapon="zombie" damage=-1.000000.
+[15-12-25 04:58:19.423][LOG] Safety: "Mabel" (11139,6849,0) store true.
+[15-12-25 05:05:02.087][LOG] Safety: "GawkGawkGawk" (11480,7024,0) restore true.
+[15-12-25 05:06:43.688][LOG] Safety: "drkbraw" (11412,6724,0) restore true.
+[15-12-25 05:06:49.878][LOG] Safety: "Mabel" (11139,6849,0) restore true.
+[15-12-25 05:08:43.784][LOG] Safety: "GawkGawkGawk" (11479,7019,0) store true.
+[15-12-25 05:09:58.818][LOG] Safety: "drkbraw" (11412,6724,0) store true.
+[15-12-25 05:10:56.075][LOG] Safety: "drkbraw" (11412,6724,0) restore true.
+[15-12-25 05:11:17.593][LOG] Safety: "GawkGawkGawk" (11479,7019,0) restore true.
+[15-12-25 05:37:21.382][INFO] Combat: "GawkGawkGawk" (11200,6781,0) hit "GawkGawkGawk" (11200,6781,0) weapon="zombie" damage=-1.000000.
+[15-12-25 05:37:22.283][INFO] Combat: "GawkGawkGawk" (11200,6781,0) hit "GawkGawkGawk" (11200,6781,0) weapon="zombie" damage=-1.000000.
+[15-12-25 05:37:23.501][INFO] Combat: "GawkGawkGawk" (11200,6781,0) hit "GawkGawkGawk" (11200,6781,0) weapon="zombie" damage=-1.000000.
+[15-12-25 05:37:23.650][INFO] Combat: "GawkGawkGawk" (11200,6781,0) hit "GawkGawkGawk" (11200,6781,0) weapon="zombie" damage=-1.000000.
+[15-12-25 05:37:23.699][INFO] Combat: "GawkGawkGawk" (11200,6781,0) hit "GawkGawkGawk" (11200,6781,0) weapon="zombie" damage=-1.000000.
+[15-12-25 05:51:17.569][LOG] Safety: "GawkGawkGawk" (11792,6786,0) restore true.
+[15-12-25 05:52:47.618][LOG] Safety: "drkbraw" (11137,6852,0) store true.
+[15-12-25 06:09:26.104][LOG] Safety: "GawkGawkGawk" (11142,6850,0) store true.
+[15-12-25 06:11:39.971][LOG] Safety: "Mabel" (11138,6851,1) store true.

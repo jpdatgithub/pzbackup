@@ -1,0 +1,29 @@
+[13-12-25 19:38:17.113] Connection add index=0 guid=315252220649642481 id=null.
+[13-12-25 19:38:18.884] 76561198067413297 "Pilantra" attempting to join.
+[13-12-25 19:38:18.886] 76561198067413297 "Pilantra" allowed to join.
+[13-12-25 19:38:20.045] Connection add index=1 guid=927741728694452380 id=null.
+[13-12-25 19:38:21.811] 76561197989990757 "Holanda" attempting to join.
+[13-12-25 19:38:21.812] 76561197989990757 "Holanda" allowed to join.
+[13-12-25 19:45:38.914] 76561197989990757 "Holanda" attempting to join used queue.
+[13-12-25 19:45:53.969] player Holanda loading time was: 14577 ms.
+[13-12-25 19:45:57.544] 76561197989990757 "Holanda" fully connected (11792,6786,0).
+[13-12-25 19:53:27.818] 76561198067413297 "Pilantra" attempting to join used queue.
+[13-12-25 19:54:05.331] player Pilantra loading time was: 35616 ms.
+[13-12-25 19:54:11.583] 76561198067413297 "Pilantra" fully connected (11792,6786,0).
+[13-12-25 20:03:30.780] Connection disconnect index=1 guid=927741728694452380 id=76561197989990757.
+[13-12-25 20:03:30.783] Connection remove index=1 guid=927741728694452380 id=76561197989990757.
+[13-12-25 20:03:30.799] 76561197989990757 "Holanda" disconnected player (11831,6872,0).
+[13-12-25 20:11:25.786] Connection add index=1 guid=671036551920209494 id=null.
+[13-12-25 20:11:27.587] 76561197989990757 "Holanda" attempting to join.
+[13-12-25 20:11:27.588] 76561197989990757 "Holanda" allowed to join.
+[13-12-25 20:11:32.306] 76561197989990757 "Holanda" attempting to join used queue.
+[13-12-25 20:11:44.002] player Holanda loading time was: 11379 ms.
+[13-12-25 20:11:45.864] 76561197989990757 "Holanda" fully connected (11831,6872,0).
+[13-12-25 20:17:22.738] user Holanda died at (11863,6880,0) (non pvp).
+[13-12-25 20:17:25.170] Connection disconnect index=1 guid=671036551920209494 id=76561197989990757.
+[13-12-25 20:17:25.174] Connection remove index=1 guid=671036551920209494 id=76561197989990757.
+[13-12-25 20:17:25.187] 76561197989990757 "Holanda" disconnected player (11863,6880,0).
+[13-12-25 20:18:55.036] user Pilantra died at (11765,6948,0) (non pvp).
+[13-12-25 20:19:02.257] Connection disconnect index=0 guid=315252220649642481 id=76561198067413297.
+[13-12-25 20:19:02.258] Connection remove index=0 guid=315252220649642481 id=76561198067413297.
+[13-12-25 20:19:02.270] 76561198067413297 "Pilantra" disconnected player (11765,6948,0).

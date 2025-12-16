@@ -1,0 +1,239 @@
+[14-12-25 19:06:39.431][info] Start chat server initialization....
+[14-12-25 19:06:39.436][info] General chat has id = 0.
+[14-12-25 19:06:39.436][info] Say chat has id = 1.
+[14-12-25 19:06:39.436][info] Shout chat has id = 2.
+[14-12-25 19:06:39.436][info] Radio chat has id = 3.
+[14-12-25 19:06:39.436][info] Admin chat has id = 4.
+[14-12-25 19:06:39.436][info] Server chat has id = 5.
+[14-12-25 19:06:39.436][info] Chat server successfully initialized.
+[14-12-25 23:15:40.422][info] Player with id = '0' tries to connect.
+[14-12-25 23:15:40.422][info] Adding player '0' to chat server.
+[14-12-25 23:15:40.424][info] Player joined to default chats.
+[14-12-25 23:15:40.426][info] Player 0(0) joined to chat server successfully.
+[14-12-25 23:40:05.575][info] Player with id = '4' tries to connect.
+[14-12-25 23:40:05.575][info] Adding player '4' to chat server.
+[14-12-25 23:40:05.575][info] Player joined to default chats.
+[14-12-25 23:40:05.576][info] Player 4(4) joined to chat server successfully.
+[14-12-25 23:40:21.277][info] Player 4 disconnecting....
+[14-12-25 23:40:21.278][info] Disconnecting player 4 finished.
+[14-12-25 23:40:21.278][info] Player 4 disconnecting....
+[14-12-25 23:40:21.278][info] Disconnecting player 4 finished.
+[14-12-25 23:40:47.457][info] Player 0 disconnecting....
+[14-12-25 23:40:47.457][info] Disconnecting player 0 finished.
+[14-12-25 23:40:47.457][info] Player 0 disconnecting....
+[14-12-25 23:40:47.457][info] Disconnecting player 0 finished.
+[14-12-25 23:48:31.123][info] Player with id = '0' tries to connect.
+[14-12-25 23:48:31.123][info] Adding player '0' to chat server.
+[14-12-25 23:48:31.123][info] Player joined to default chats.
+[14-12-25 23:48:31.123][info] Player 0(0) joined to chat server successfully.
+[14-12-25 23:58:38.094][info] Player 0 disconnecting....
+[14-12-25 23:58:38.094][info] Disconnecting player 0 finished.
+[14-12-25 23:58:38.095][info] Player with id = '0' tries to connect.
+[14-12-25 23:58:38.095][info] Adding player '0' to chat server.
+[14-12-25 23:58:38.095][error] Player or connection is not found on server!.
+[14-12-25 23:58:38.095][error] player = null.
+[14-12-25 23:58:40.773][info] Player with id = '0' tries to connect.
+[14-12-25 23:58:40.773][info] Adding player '0' to chat server.
+[14-12-25 23:58:40.773][info] Player joined to default chats.
+[14-12-25 23:58:40.774][info] Player 0(0) joined to chat server successfully.
+[15-12-25 00:26:37.043][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[15-12-25 00:26:37.044][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[15-12-25 00:26:44.143][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[15-12-25 00:26:44.143][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[15-12-25 00:27:00.313][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[15-12-25 00:27:00.313][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[15-12-25 00:27:19.145][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[15-12-25 00:27:19.145][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[15-12-25 00:33:41.265][info] Player with id = '4' tries to connect.
+[15-12-25 00:33:41.265][info] Adding player '4' to chat server.
+[15-12-25 00:33:41.266][info] Player joined to default chats.
+[15-12-25 00:33:41.266][info] Player 4(4) joined to chat server successfully.
+[15-12-25 00:46:26.420][info] Player with id = '8' tries to connect.
+[15-12-25 00:46:26.420][info] Adding player '8' to chat server.
+[15-12-25 00:46:26.420][info] Player joined to default chats.
+[15-12-25 00:46:26.420][info] Player 8(8) joined to chat server successfully.
+[15-12-25 00:51:11.052][info] Player 8 disconnecting....
+[15-12-25 00:51:11.053][info] Disconnecting player 8 finished.
+[15-12-25 00:51:11.053][info] Player 8 disconnecting....
+[15-12-25 00:51:11.053][info] Disconnecting player 8 finished.
+[15-12-25 00:52:40.688][info] Player with id = '8' tries to connect.
+[15-12-25 00:52:40.688][info] Adding player '8' to chat server.
+[15-12-25 00:52:40.688][info] Player joined to default chats.
+[15-12-25 00:52:40.688][info] Player 8(8) joined to chat server successfully.
+[15-12-25 00:59:58.519][info] Player 8 disconnecting....
+[15-12-25 00:59:58.519][info] Disconnecting player 8 finished.
+[15-12-25 00:59:58.519][info] Player 8 disconnecting....
+[15-12-25 00:59:58.519][info] Disconnecting player 8 finished.
+[15-12-25 01:02:54.733][info] Player 4 disconnecting....
+[15-12-25 01:02:54.733][info] Disconnecting player 4 finished.
+[15-12-25 01:02:54.733][info] Player 4 disconnecting....
+[15-12-25 01:02:54.733][info] Disconnecting player 4 finished.
+[15-12-25 01:04:11.528][info] Player with id = '4' tries to connect.
+[15-12-25 01:04:11.528][info] Adding player '4' to chat server.
+[15-12-25 01:04:11.528][info] Player joined to default chats.
+[15-12-25 01:04:11.528][info] Player 4(4) joined to chat server successfully.
+[15-12-25 01:21:40.604][info] Player with id = '8' tries to connect.
+[15-12-25 01:21:40.604][info] Adding player '8' to chat server.
+[15-12-25 01:21:40.604][info] Player joined to default chats.
+[15-12-25 01:21:40.604][info] Player 8(8) joined to chat server successfully.
+[15-12-25 01:48:31.499][info] Player with id = '12' tries to connect.
+[15-12-25 01:48:31.499][info] Adding player '12' to chat server.
+[15-12-25 01:48:31.499][info] Player joined to default chats.
+[15-12-25 01:48:31.499][info] Player 12(12) joined to chat server successfully.
+[15-12-25 01:50:24.970][info] Player 4 disconnecting....
+[15-12-25 01:50:24.970][info] Disconnecting player 4 finished.
+[15-12-25 01:50:24.970][info] Player 4 disconnecting....
+[15-12-25 01:50:24.970][info] Disconnecting player 4 finished.
+[15-12-25 01:51:48.193][info] Player with id = '4' tries to connect.
+[15-12-25 01:51:48.193][info] Adding player '4' to chat server.
+[15-12-25 01:51:48.193][info] Player joined to default chats.
+[15-12-25 01:51:48.193][info] Player 4(4) joined to chat server successfully.
+[15-12-25 01:56:55.199][info] Player 0 disconnecting....
+[15-12-25 01:56:55.199][info] Disconnecting player 0 finished.
+[15-12-25 01:56:55.199][info] Player 0 disconnecting....
+[15-12-25 01:56:55.199][info] Disconnecting player 0 finished.
+[15-12-25 01:59:45.233][info] Got message:ChatMessage{chat=Local, author='carlinho', text='ta mt escuro'}.
+[15-12-25 01:59:45.233][info] Message ChatMessage{chat=Local, author='carlinho', text='ta mt escuro'} sent to chat (id = 1) members.
+[15-12-25 02:00:00.134][info] Got message:ChatMessage{chat=Local, author='carlinho', text='ou é light bug?'}.
+[15-12-25 02:00:00.134][info] Message ChatMessage{chat=Local, author='carlinho', text='ou é light bug?'} sent to chat (id = 1) members.
+[15-12-25 02:03:24.528][info] Got message:ChatMessage{chat=Local, author='carlinho', text='eu n sei cozinhar n'}.
+[15-12-25 02:03:24.528][info] Message ChatMessage{chat=Local, author='carlinho', text='eu n sei cozinhar n'} sent to chat (id = 1) members.
+[15-12-25 02:07:46.918][info] Got message:ChatMessage{chat=Local, author='carlinho', text='si jejeje'}.
+[15-12-25 02:07:46.918][info] Message ChatMessage{chat=Local, author='carlinho', text='si jejeje'} sent to chat (id = 1) members.
+[15-12-25 02:08:11.428][info] Got message:ChatMessage{chat=Local, author='carlinho', text='peguei'}.
+[15-12-25 02:08:11.428][info] Message ChatMessage{chat=Local, author='carlinho', text='peguei'} sent to chat (id = 1) members.
+[15-12-25 02:08:14.607][info] Got message:ChatMessage{chat=Local, author='carlinho', text='botie'}.
+[15-12-25 02:08:14.607][info] Message ChatMessage{chat=Local, author='carlinho', text='botie'} sent to chat (id = 1) members.
+[15-12-25 02:09:41.263][info] Got message:ChatMessage{chat=Local, author='carlinho', text='preciso comer'}.
+[15-12-25 02:09:41.263][info] Message ChatMessage{chat=Local, author='carlinho', text='preciso comer'} sent to chat (id = 1) members.
+[15-12-25 02:10:19.531][info] Got message:ChatMessage{chat=Local, author='carlinho', text='to checando'}.
+[15-12-25 02:10:19.531][info] Message ChatMessage{chat=Local, author='carlinho', text='to checando'} sent to chat (id = 1) members.
+[15-12-25 02:12:22.249][info] Got message:ChatMessage{chat=Local, author='carlinho', text='comi 1/4 mas to c fome'}.
+[15-12-25 02:12:22.249][info] Message ChatMessage{chat=Local, author='carlinho', text='comi 1/4 mas to c fome'} sent to chat (id = 1) members.
+[15-12-25 02:14:03.277][info] Got message:ChatMessage{chat=Local, author='Mabel', text='alou carlinho'}.
+[15-12-25 02:14:03.278][info] Message ChatMessage{chat=Local, author='Mabel', text='alou carlinho'} sent to chat (id = 1) members.
+[15-12-25 02:14:33.945][info] Got message:ChatMessage{chat=Local, author='Mabel', text='eae'}.
+[15-12-25 02:14:33.945][info] Message ChatMessage{chat=Local, author='Mabel', text='eae'} sent to chat (id = 1) members.
+[15-12-25 02:14:42.390][info] Got message:ChatMessage{chat=Local, author='carlinho', text='va da o cu'}.
+[15-12-25 02:14:42.390][info] Message ChatMessage{chat=Local, author='carlinho', text='va da o cu'} sent to chat (id = 1) members.
+[15-12-25 02:22:47.834][info] Got message:ChatMessage{chat=Local, author='carlinho', text='nao'}.
+[15-12-25 02:22:47.834][info] Message ChatMessage{chat=Local, author='carlinho', text='nao'} sent to chat (id = 1) members.
+[15-12-25 02:23:00.140][info] Got message:ChatMessage{chat=Local, author='carlinho', text='ta foda digitar nesse chat'}.
+[15-12-25 02:23:00.141][info] Message ChatMessage{chat=Local, author='carlinho', text='ta foda digitar nesse chat'} sent to chat (id = 1) members.
+[15-12-25 02:23:01.753][info] Got message:ChatMessage{chat=Local, author='Mabel', text='quer um cigarro?'}.
+[15-12-25 02:23:01.753][info] Message ChatMessage{chat=Local, author='Mabel', text='quer um cigarro?'} sent to chat (id = 1) members.
+[15-12-25 02:23:08.174][info] Got message:ChatMessage{chat=Local, author='Mabel', text='askdsdkjfjdskf'}.
+[15-12-25 02:23:08.175][info] Message ChatMessage{chat=Local, author='Mabel', text='askdsdkjfjdskf'} sent to chat (id = 1) members.
+[15-12-25 02:23:50.506][info] Got message:ChatMessage{chat=Local, author='carlinho', text='dirigir é mt dificil nesse jogo'}.
+[15-12-25 02:23:50.507][info] Message ChatMessage{chat=Local, author='carlinho', text='dirigir é mt dificil nesse jogo'} sent to chat (id = 1) members.
+[15-12-25 02:23:59.568][info] Got message:ChatMessage{chat=Local, author='carlinho', text='era pra eu ter pegado sunny driver'}.
+[15-12-25 02:23:59.569][info] Message ChatMessage{chat=Local, author='carlinho', text='era pra eu ter pegado sunny driver'} sent to chat (id = 1) members.
+[15-12-25 02:25:18.864][info] Got message:ChatMessage{chat=Local, author='carlinho', text='chegando na 7th'}.
+[15-12-25 02:25:18.864][info] Message ChatMessage{chat=Local, author='carlinho', text='chegando na 7th'} sent to chat (id = 1) members.
+[15-12-25 02:25:32.292][info] Got message:ChatMessage{chat=Local, author='carlinho', text='rdds'}.
+[15-12-25 02:25:32.292][info] Message ChatMessage{chat=Local, author='carlinho', text='rdds'} sent to chat (id = 1) members.
+[15-12-25 02:25:40.479][info] Got message:ChatMessage{chat=Local, author='carlinho', text='essa ali de tras é a 6'}.
+[15-12-25 02:25:40.479][info] Message ChatMessage{chat=Local, author='carlinho', text='essa ali de tras é a 6'} sent to chat (id = 1) members.
+[15-12-25 02:33:26.688][info] Got message:ChatMessage{chat=Local, author='carlinho', text='eu to morendo'}.
+[15-12-25 02:33:26.689][info] Message ChatMessage{chat=Local, author='carlinho', text='eu to morendo'} sent to chat (id = 1) members.
+[15-12-25 02:35:26.070][info] Got message:ChatMessage{chat=Local, author='carlinho', text='eu to morrendo mds'}.
+[15-12-25 02:35:26.070][info] Message ChatMessage{chat=Local, author='carlinho', text='eu to morrendo mds'} sent to chat (id = 1) members.
+[15-12-25 02:35:53.665][info] Got message:ChatMessage{chat=Local, author='carlinho', text='health inspection eu joao'}.
+[15-12-25 02:35:53.665][info] Message ChatMessage{chat=Local, author='carlinho', text='health inspection eu joao'} sent to chat (id = 1) members.
+[15-12-25 02:36:05.974][info] Got message:ChatMessage{chat=Local, author='carlinho', text='eu to morrendo mds'}.
+[15-12-25 02:36:05.974][info] Message ChatMessage{chat=Local, author='carlinho', text='eu to morrendo mds'} sent to chat (id = 1) members.
+[15-12-25 02:36:11.772][info] Got message:ChatMessage{chat=Local, author='carlinho', text='me ajuda porra'}.
+[15-12-25 02:36:11.773][info] Message ChatMessage{chat=Local, author='carlinho', text='me ajuda porra'} sent to chat (id = 1) members.
+[15-12-25 02:36:19.727][info] Got message:ChatMessage{chat=Local, author='carlinho', text='eu vo morrer'}.
+[15-12-25 02:36:19.728][info] Message ChatMessage{chat=Local, author='carlinho', text='eu vo morrer'} sent to chat (id = 1) members.
+[15-12-25 02:37:24.430][info] Got message:ChatMessage{chat=Local, author='carlinho', text='JOAO PORRA EU VOU MORRE MIN AJUDA'}.
+[15-12-25 02:37:24.431][info] Message ChatMessage{chat=Local, author='carlinho', text='JOAO PORRA EU VOU MORRE MIN AJUDA'} sent to chat (id = 1) members.
+[15-12-25 02:39:00.502][info] Player 12 disconnecting....
+[15-12-25 02:39:00.502][info] Disconnecting player 12 finished.
+[15-12-25 02:39:00.502][info] Player 12 disconnecting....
+[15-12-25 02:39:00.502][info] Disconnecting player 12 finished.
+[15-12-25 02:45:24.723][info] Got message:ChatMessage{chat=Local, author='Mabel', text='psst'}.
+[15-12-25 02:45:24.723][info] Message ChatMessage{chat=Local, author='Mabel', text='psst'} sent to chat (id = 2) members.
+[15-12-25 03:36:04.217][info] Got message:ChatMessage{chat=Local, author='Mabel', text='hey'}.
+[15-12-25 03:36:04.218][info] Message ChatMessage{chat=Local, author='Mabel', text='hey'} sent to chat (id = 2) members.
+[15-12-25 03:51:10.230][info] Player 8 disconnecting....
+[15-12-25 03:51:10.231][info] Disconnecting player 8 finished.
+[15-12-25 03:51:10.233][info] Player 8 disconnecting....
+[15-12-25 03:51:10.233][info] Disconnecting player 8 finished.
+[15-12-25 04:09:43.467][info] Player 4 disconnecting....
+[15-12-25 04:09:43.468][info] Disconnecting player 4 finished.
+[15-12-25 04:09:43.468][info] Player 4 disconnecting....
+[15-12-25 04:09:43.468][info] Disconnecting player 4 finished.
+[15-12-25 04:15:25.073][info] Player with id = '0' tries to connect.
+[15-12-25 04:15:25.073][info] Adding player '0' to chat server.
+[15-12-25 04:15:25.074][info] Player joined to default chats.
+[15-12-25 04:15:25.075][info] Player 0(0) joined to chat server successfully.
+[15-12-25 04:22:05.039][info] Player joined admin chat.
+[15-12-25 04:22:28.532][info] Player 0 are leaving admin chat....
+[15-12-25 04:22:28.532][info] Player 0 leaved admin chat.
+[15-12-25 04:49:59.460][info] Player with id = '8' tries to connect.
+[15-12-25 04:49:59.460][info] Adding player '8' to chat server.
+[15-12-25 04:49:59.460][info] Player joined to default chats.
+[15-12-25 04:49:59.460][info] Player 8(8) joined to chat server successfully.
+[15-12-25 04:55:54.519][info] Player 8 disconnecting....
+[15-12-25 04:55:54.519][info] Disconnecting player 8 finished.
+[15-12-25 04:55:54.519][info] Player 8 disconnecting....
+[15-12-25 04:55:54.519][info] Disconnecting player 8 finished.
+[15-12-25 04:58:19.422][info] Player 0 disconnecting....
+[15-12-25 04:58:19.423][info] Disconnecting player 0 finished.
+[15-12-25 04:58:19.423][info] Player 0 disconnecting....
+[15-12-25 04:58:19.423][info] Disconnecting player 0 finished.
+[15-12-25 05:05:02.087][info] Player with id = '4' tries to connect.
+[15-12-25 05:05:02.087][info] Adding player '4' to chat server.
+[15-12-25 05:05:02.087][info] Player joined to default chats.
+[15-12-25 05:05:02.087][info] Player 4(4) joined to chat server successfully.
+[15-12-25 05:06:43.687][info] Player with id = '8' tries to connect.
+[15-12-25 05:06:43.687][info] Adding player '8' to chat server.
+[15-12-25 05:06:43.687][info] Player joined to default chats.
+[15-12-25 05:06:43.687][info] Player 8(8) joined to chat server successfully.
+[15-12-25 05:06:49.877][info] Player with id = '0' tries to connect.
+[15-12-25 05:06:49.877][info] Adding player '0' to chat server.
+[15-12-25 05:06:49.877][info] Player joined to default chats.
+[15-12-25 05:06:49.878][info] Player 0(0) joined to chat server successfully.
+[15-12-25 05:08:43.784][info] Player 4 disconnecting....
+[15-12-25 05:08:43.784][info] Disconnecting player 4 finished.
+[15-12-25 05:08:43.784][info] Player 4 disconnecting....
+[15-12-25 05:08:43.784][info] Disconnecting player 4 finished.
+[15-12-25 05:09:58.818][info] Player 8 disconnecting....
+[15-12-25 05:09:58.818][info] Disconnecting player 8 finished.
+[15-12-25 05:09:58.818][info] Player 8 disconnecting....
+[15-12-25 05:09:58.818][info] Disconnecting player 8 finished.
+[15-12-25 05:10:56.074][info] Player with id = '4' tries to connect.
+[15-12-25 05:10:56.074][info] Adding player '4' to chat server.
+[15-12-25 05:10:56.075][info] Player joined to default chats.
+[15-12-25 05:10:56.075][info] Player 4(4) joined to chat server successfully.
+[15-12-25 05:11:17.592][info] Player with id = '8' tries to connect.
+[15-12-25 05:11:17.592][info] Adding player '8' to chat server.
+[15-12-25 05:11:17.592][info] Player joined to default chats.
+[15-12-25 05:11:17.592][info] Player 8(8) joined to chat server successfully.
+[15-12-25 05:15:20.720][info] Got message:ChatMessage{chat=Local, author='GawkGawkGawk', text='HEY YOU!'}.
+[15-12-25 05:15:20.720][info] Message ChatMessage{chat=Local, author='GawkGawkGawk', text='HEY YOU!'} sent to chat (id = 2) members.
+[15-12-25 05:38:41.801][info] Got message:ChatMessage{chat=Local, author='drkbraw', text='HEY YOU!'}.
+[15-12-25 05:38:41.801][info] Message ChatMessage{chat=Local, author='drkbraw', text='HEY YOU!'} sent to chat (id = 2) members.
+[15-12-25 05:51:05.715][info] Player 8 disconnecting....
+[15-12-25 05:51:05.716][info] Disconnecting player 8 finished.
+[15-12-25 05:51:05.716][info] Player with id = '8' tries to connect.
+[15-12-25 05:51:05.716][info] Adding player '8' to chat server.
+[15-12-25 05:51:05.716][error] Player or connection is not found on server!.
+[15-12-25 05:51:05.716][error] player = null.
+[15-12-25 05:51:17.568][info] Player with id = '8' tries to connect.
+[15-12-25 05:51:17.568][info] Adding player '8' to chat server.
+[15-12-25 05:51:17.568][info] Player joined to default chats.
+[15-12-25 05:51:17.568][info] Player 8(8) joined to chat server successfully.
+[15-12-25 05:52:47.618][info] Player 4 disconnecting....
+[15-12-25 05:52:47.618][info] Disconnecting player 4 finished.
+[15-12-25 05:52:47.618][info] Player 4 disconnecting....
+[15-12-25 05:52:47.618][info] Disconnecting player 4 finished.
+[15-12-25 06:09:26.104][info] Player 8 disconnecting....
+[15-12-25 06:09:26.104][info] Disconnecting player 8 finished.
+[15-12-25 06:09:26.104][info] Player 8 disconnecting....
+[15-12-25 06:09:26.104][info] Disconnecting player 8 finished.
+[15-12-25 06:11:39.971][info] Player 0 disconnecting....
+[15-12-25 06:11:39.971][info] Disconnecting player 0 finished.
+[15-12-25 06:11:39.971][info] Player 0 disconnecting....
+[15-12-25 06:11:39.971][info] Disconnecting player 0 finished.

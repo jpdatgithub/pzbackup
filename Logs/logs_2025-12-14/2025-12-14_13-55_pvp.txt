@@ -1,0 +1,70 @@
+[14-12-25 15:17:28.579][LOG] Safety: "Mabel" (11246,6830,0) restore true.
+[14-12-25 15:25:28.707][LOG] Safety: "Holanda" (11248,6837,0) restore true.
+[14-12-25 15:41:52.821][INFO] Combat: "Holanda" (11425,6846,0) hit "Holanda" (11425,6845,0) weapon="zombie" damage=-1.000000.
+[14-12-25 15:41:54.169][INFO] Combat: "Holanda" (11425,6847,0) hit "Holanda" (11425,6845,0) weapon="zombie" damage=-1.000000.
+[14-12-25 15:45:00.904][LOG] Safety: "Holanda" (11245,6815,0) store true.
+[14-12-25 15:50:08.637][LOG] Safety: "Mabel" (11138,6851,1) store true.
+[14-12-25 15:58:42.244][LOG] Safety: "Sarinha" (6057,5349,0) restore true.
+[14-12-25 16:01:23.714][INFO] Combat: "Sarinha" (6075,5385,0) hit "Sarinha" (6075,5388,0) weapon="zombie" damage=-1.000000.
+[14-12-25 16:01:24.524][INFO] Combat: "Sarinha" (6075,5385,0) hit "Sarinha" (6075,5388,0) weapon="zombie" damage=-1.000000.
+[14-12-25 16:01:25.076][INFO] Combat: "Sarinha" (6075,5385,0) hit "Sarinha" (6075,5387,0) weapon="zombie" damage=-1.000000.
+[14-12-25 16:05:35.407][LOG] Safety: "Mabel" (11138,6851,1) restore true.
+[14-12-25 16:09:58.867][LOG] Safety: "Sarinha" (6057,5349,0) restore true.
+[14-12-25 16:17:56.668][INFO] Combat: "Sarinha" (6132,5303,0) hit "Sarinha" (6132,5303,0) weapon="zombie" damage=-1.000000.
+[14-12-25 16:29:04.651][LOG] Safety: "Sarinha" (6519,5479,0) restore true.
+[14-12-25 16:30:33.222][INFO] Combat: "Sarinha" (6515,5442,0) hit "Sarinha" (6514,5441,0) weapon="zombie" damage=-1.000000.
+[14-12-25 16:30:35.509][INFO] Combat: "Sarinha" (6514,5441,0) hit "Sarinha" (6514,5441,0) weapon="zombie" damage=-1.000000.
+[14-12-25 16:30:37.748][INFO] Combat: "Sarinha" (6514,5441,0) hit "Sarinha" (6514,5441,0) weapon="zombie" damage=-1.000000.
+[14-12-25 16:30:39.959][INFO] Combat: "Sarinha" (6514,5442,0) hit "Sarinha" (6514,5441,0) weapon="zombie" damage=-1.000000.
+[14-12-25 16:30:42.258][INFO] Combat: "Sarinha" (6514,5442,0) hit "Sarinha" (6514,5441,0) weapon="zombie" damage=-1.000000.
+[14-12-25 16:30:44.632][INFO] Combat: "Sarinha" (6514,5442,0) hit "Sarinha" (6514,5441,0) weapon="zombie" damage=-1.000000.
+[14-12-25 16:30:46.888][INFO] Combat: "Sarinha" (6514,5442,0) hit "Sarinha" (6514,5441,0) weapon="zombie" damage=-1.000000.
+[14-12-25 16:30:47.488][INFO] Combat: "Mabel" (11457,6922,0) hit "Mabel" (11457,6922,0) weapon="zombie" damage=-1.000000.
+[14-12-25 16:30:49.368][INFO] Combat: "Sarinha" (6514,5442,0) hit "Sarinha" (6514,5441,0) weapon="zombie" damage=-1.000000.
+[14-12-25 16:30:51.642][INFO] Combat: "Sarinha" (6514,5442,0) hit "Sarinha" (6514,5441,0) weapon="zombie" damage=-1.000000.
+[14-12-25 16:30:54.044][INFO] Combat: "Sarinha" (6514,5442,0) hit "Sarinha" (6514,5441,0) weapon="zombie" damage=-1.000000.
+[14-12-25 16:30:56.301][INFO] Combat: "Sarinha" (6514,5442,0) hit "Sarinha" (6514,5441,0) weapon="zombie" damage=-1.000000.
+[14-12-25 16:35:05.260][LOG] Safety: "Sarinha" (11792,6786,0) restore true.
+[14-12-25 16:35:36.469][LOG] Safety: "Mabel" (11101,6801,0) store true.
+[14-12-25 16:44:42.619][INFO] Combat: "Sarinha" (11866,6792,0) hit "Sarinha" (11866,6791,0) weapon="zombie" damage=-1.000000.
+[14-12-25 16:49:18.961][LOG] Safety: "Mabel" (11101,6801,0) restore true.
+[14-12-25 16:51:06.210][INFO] Combat: "Mabel" (11188,6900,0) hit "Mabel" (11185,6899,0) weapon="zombie" damage=-1.000000.
+[14-12-25 16:51:06.560][INFO] Combat: "Mabel" (11181,6899,0) hit "Mabel" (11185,6899,0) weapon="zombie" damage=-1.000000.
+[14-12-25 16:51:07.573][INFO] Combat: "Mabel" (11188,6900,0) hit "Mabel" (11185,6899,0) weapon="zombie" damage=-1.000000.
+[14-12-25 16:51:07.838][INFO] Combat: "Mabel" (11185,6899,0) hit "Mabel" (11185,6899,0) weapon="zombie" damage=-1.000000.
+[14-12-25 16:51:08.673][INFO] Combat: "Mabel" (11185,6899,0) hit "Mabel" (11185,6899,0) weapon="zombie" damage=-1.000000.
+[14-12-25 16:51:08.939][INFO] Combat: "Mabel" (11185,6899,0) hit "Mabel" (11185,6899,0) weapon="zombie" damage=-1.000000.
+[14-12-25 16:51:09.826][INFO] Combat: "Mabel" (11185,6899,0) hit "Mabel" (11185,6899,0) weapon="zombie" damage=-1.000000.
+[14-12-25 16:51:10.038][INFO] Combat: "Mabel" (11185,6899,0) hit "Mabel" (11185,6899,0) weapon="zombie" damage=-1.000000.
+[14-12-25 16:51:10.308][INFO] Combat: "Mabel" (11183,6897,0) hit "Mabel" (11185,6899,0) weapon="zombie" damage=-1.000000.
+[14-12-25 16:56:47.510][LOG] Safety: "Mabel" (11772,6752,0) restore true.
+[14-12-25 17:12:25.298][LOG] Safety: "Mabel" (11138,6805,0) store true.
+[14-12-25 17:13:15.718][LOG] Safety: "Mabel" (11138,6805,0) restore true.
+[14-12-25 17:46:13.627][LOG] Safety: "Pilantra" (11247,6835,0) restore true.
+[14-12-25 18:05:17.705][LOG] Safety: "Mabel" (11138,6852,1) store true.
+[14-12-25 18:08:23.218][LOG] Safety: "Sarinha" (11134,6853,0) store true.
+[14-12-25 18:12:19.795][LOG] Safety: "Holanda" (11245,6815,0) restore true.
+[14-12-25 18:13:20.356][INFO] Combat: "Holanda" (11245,6815,0) hit "Holanda" (11245,6815,0) weapon="zombie" damage=-1.000000.
+[14-12-25 18:13:21.122][INFO] Combat: "Holanda" (11245,6815,0) hit "Holanda" (11245,6815,0) weapon="zombie" damage=-1.000000.
+[14-12-25 18:13:21.876][INFO] Combat: "Holanda" (11245,6815,0) hit "Holanda" (11245,6815,0) weapon="zombie" damage=-1.000000.
+[14-12-25 18:13:22.306][INFO] Combat: "Holanda" (11245,6815,0) hit "Holanda" (11245,6815,0) weapon="zombie" damage=-1.000000.
+[14-12-25 18:13:22.388][INFO] Combat: "Holanda" (11245,6815,0) hit "Holanda" (11245,6815,0) weapon="zombie" damage=-1.000000.
+[14-12-25 18:13:23.239][INFO] Combat: "Holanda" (11245,6815,0) hit "Holanda" (11245,6815,0) weapon="zombie" damage=-1.000000.
+[14-12-25 18:13:25.453][INFO] Combat: "Holanda" (11245,6815,0) hit "Holanda" (11245,6815,0) weapon="zombie" damage=-1.000000.
+[14-12-25 18:13:26.337][INFO] Combat: "Holanda" (11245,6815,0) hit "Holanda" (11245,6815,0) weapon="zombie" damage=-1.000000.
+[14-12-25 18:13:28.354][INFO] Combat: "Holanda" (11245,6815,0) hit "Holanda" (11245,6815,0) weapon="zombie" damage=-1.000000.
+[14-12-25 18:13:28.789][INFO] Combat: "Holanda" (11245,6815,0) hit "Holanda" (11245,6815,0) weapon="zombie" damage=-1.000000.
+[14-12-25 18:13:32.479][INFO] Combat: "Holanda" (11245,6815,0) hit "Holanda" (11245,6815,0) weapon="zombie" damage=-1.000000.
+[14-12-25 18:13:34.588][INFO] Combat: "Holanda" (11245,6815,0) hit "Holanda" (11245,6815,0) weapon="zombie" damage=-1.000000.
+[14-12-25 18:13:36.736][INFO] Combat: "Holanda" (11245,6815,0) hit "Holanda" (11245,6815,0) weapon="zombie" damage=-1.000000.
+[14-12-25 18:13:38.723][INFO] Combat: "Holanda" (11245,6815,0) hit "Holanda" (11245,6815,0) weapon="zombie" damage=-1.000000.
+[14-12-25 18:13:41.774][INFO] Combat: "Holanda" (11245,6815,0) hit "Holanda" (11245,6815,0) weapon="zombie" damage=-1.000000.
+[14-12-25 18:13:41.974][INFO] Combat: "Holanda" (11245,6815,0) hit "Holanda" (11245,6815,0) weapon="zombie" damage=-1.000000.
+[14-12-25 18:13:43.039][INFO] Combat: "Holanda" (11245,6815,0) hit "Holanda" (11245,6815,0) weapon="zombie" damage=-1.000000.
+[14-12-25 18:13:43.955][INFO] Combat: "Holanda" (11245,6815,0) hit "Holanda" (11245,6815,0) weapon="zombie" damage=-1.000000.
+[14-12-25 18:13:44.805][INFO] Combat: "Holanda" (11245,6815,0) hit "Holanda" (11245,6815,0) weapon="zombie" damage=-1.000000.
+[14-12-25 18:15:29.348][LOG] Safety: "Holanda" (11759,6684,0) restore true.
+[14-12-25 18:35:18.614][LOG] Safety: "Mabel" (11138,6852,1) restore true.
+[14-12-25 18:43:43.220][LOG] Safety: "Mabel" (11138,6851,1) store true.
+[14-12-25 18:51:09.968][LOG] Safety: "Pilantra" (10992,6729,0) store true.
+[14-12-25 18:51:10.189][LOG] Safety: "Holanda" (11239,6840,0) store true.

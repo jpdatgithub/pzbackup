@@ -1,0 +1,72 @@
+[16-12-25 14:30:21.698][info] Start chat server initialization....
+[16-12-25 14:30:21.701][info] General chat has id = 0.
+[16-12-25 14:30:21.702][info] Say chat has id = 1.
+[16-12-25 14:30:21.702][info] Shout chat has id = 2.
+[16-12-25 14:30:21.702][info] Radio chat has id = 3.
+[16-12-25 14:30:21.702][info] Admin chat has id = 4.
+[16-12-25 14:30:21.702][info] Server chat has id = 5.
+[16-12-25 14:30:21.702][info] Chat server successfully initialized.
+[16-12-25 15:36:32.992][info] Player with id = '4' tries to connect.
+[16-12-25 15:36:32.993][info] Adding player '4' to chat server.
+[16-12-25 15:36:32.996][info] Player joined to default chats.
+[16-12-25 15:36:32.996][info] Player 4(4) joined to chat server successfully.
+[16-12-25 15:36:38.765][info] Player with id = '0' tries to connect.
+[16-12-25 15:36:38.765][info] Adding player '0' to chat server.
+[16-12-25 15:36:38.765][info] Player joined to default chats.
+[16-12-25 15:36:38.765][info] Player 0(0) joined to chat server successfully.
+[16-12-25 15:51:20.696][info] Whisper chat starting....
+[16-12-25 15:51:20.697][info] Player 'carlinho' attempt to start whispering with 'Mabel'.
+[16-12-25 15:51:20.697][info] Both players found.
+[16-12-25 15:51:20.700][info] Whisper chat (id = 6) between '0' and '4' started.
+[16-12-25 15:51:20.831][info] Got message:ChatMessage{chat=Private, author='carlinho', text='cabin road'}.
+[16-12-25 15:51:20.832][info] Message ChatMessage{chat=Private, author='carlinho', text='cabin road'} sent to chat (id = 6) members.
+[16-12-25 15:56:12.527][info] Got message:ChatMessage{chat=Private, author='carlinho', text='eu durmo tmb se precisar'}.
+[16-12-25 15:56:12.527][info] Message ChatMessage{chat=Private, author='carlinho', text='eu durmo tmb se precisar'} sent to chat (id = 6) members.
+[16-12-25 16:02:51.020][info] Got message:ChatMessage{chat=Local, author='carlinho', text='tava bugando n ia'}.
+[16-12-25 16:02:51.021][info] Message ChatMessage{chat=Local, author='carlinho', text='tava bugando n ia'} sent to chat (id = 1) members.
+[16-12-25 16:03:16.343][info] Got message:ChatMessage{chat=Private, author='carlinho', text='nao'}.
+[16-12-25 16:03:16.343][info] Message ChatMessage{chat=Private, author='carlinho', text='nao'} sent to chat (id = 6) members.
+[16-12-25 16:03:20.611][info] Got message:ChatMessage{chat=Local, author='carlinho', text='nao'}.
+[16-12-25 16:03:20.611][info] Message ChatMessage{chat=Local, author='carlinho', text='nao'} sent to chat (id = 1) members.
+[16-12-25 16:03:53.427][info] Got message:ChatMessage{chat=Local, author='carlinho', text='eu tenho uma pa'}.
+[16-12-25 16:03:53.427][info] Message ChatMessage{chat=Local, author='carlinho', text='eu tenho uma pa'} sent to chat (id = 1) members.
+[16-12-25 16:05:51.042][info] Got message:ChatMessage{chat=Local, author='carlinho', text='ja temos gerador?'}.
+[16-12-25 16:05:51.042][info] Message ChatMessage{chat=Local, author='carlinho', text='ja temos gerador?'} sent to chat (id = 1) members.
+[16-12-25 16:06:25.932][info] Got message:ChatMessage{chat=Local, author='carlinho', text='isso'}.
+[16-12-25 16:06:25.932][info] Message ChatMessage{chat=Local, author='carlinho', text='isso'} sent to chat (id = 1) members.
+[16-12-25 16:10:06.227][info] Got message:ChatMessage{chat=Local, author='carlinho', text='q q eu faço qnd eu to agitado?'}.
+[16-12-25 16:10:06.227][info] Message ChatMessage{chat=Local, author='carlinho', text='q q eu faço qnd eu to agitado?'} sent to chat (id = 1) members.
+[16-12-25 16:11:44.136][info] Got message:ChatMessage{chat=Local, author='carlinho', text='cigarro'}.
+[16-12-25 16:11:44.136][info] Message ChatMessage{chat=Local, author='carlinho', text='cigarro'} sent to chat (id = 1) members.
+[16-12-25 16:18:30.342][info] Got message:ChatMessage{chat=Local, author='carlinho', text='vamo pegar outro carro tmb'}.
+[16-12-25 16:18:30.342][info] Message ChatMessage{chat=Local, author='carlinho', text='vamo pegar outro carro tmb'} sent to chat (id = 1) members.
+[16-12-25 16:18:44.311][info] Got message:ChatMessage{chat=Local, author='carlinho', text='se a gnt for de 2 é melhor pra destrair os bichos'}.
+[16-12-25 16:18:44.312][info] Message ChatMessage{chat=Local, author='carlinho', text='se a gnt for de 2 é melhor pra destrair os bichos'} sent to chat (id = 1) members.
+[16-12-25 16:19:12.041][info] Got message:ChatMessage{chat=Local, author='carlinho', text='vamo pegar na rua n?'}.
+[16-12-25 16:19:12.041][info] Message ChatMessage{chat=Local, author='carlinho', text='vamo pegar na rua n?'} sent to chat (id = 1) members.
+[16-12-25 16:19:18.162][info] Got message:ChatMessage{chat=Local, author='carlinho', text='pra eu ter o meuzinho'}.
+[16-12-25 16:19:18.163][info] Message ChatMessage{chat=Local, author='carlinho', text='pra eu ter o meuzinho'} sent to chat (id = 1) members.
+[16-12-25 16:19:28.755][info] Got message:ChatMessage{chat=Local, author='carlinho', text='sei n mas tem carro q pode pegar'}.
+[16-12-25 16:19:28.755][info] Message ChatMessage{chat=Local, author='carlinho', text='sei n mas tem carro q pode pegar'} sent to chat (id = 1) members.
+[16-12-25 16:26:25.071][info] Got message:ChatMessage{chat=Private, author='carlinho', text='baute['}.
+[16-12-25 16:26:25.071][info] Message ChatMessage{chat=Private, author='carlinho', text='baute['} sent to chat (id = 6) members.
+[16-12-25 16:26:37.055][info] Got message:ChatMessage{chat=Local, author='carlinho', text='bateu'}.
+[16-12-25 16:26:37.056][info] Message ChatMessage{chat=Local, author='carlinho', text='bateu'} sent to chat (id = 1) members.
+[16-12-25 16:26:46.422][info] Got message:ChatMessage{chat=Local, author='carlinho', text='acho q parou d epegar'}.
+[16-12-25 16:26:46.422][info] Message ChatMessage{chat=Local, author='carlinho', text='acho q parou d epegar'} sent to chat (id = 1) members.
+[16-12-25 16:27:02.539][info] Got message:ChatMessage{chat=Local, author='carlinho', text='parou de pegar'}.
+[16-12-25 16:27:02.540][info] Message ChatMessage{chat=Local, author='carlinho', text='parou de pegar'} sent to chat (id = 1) members.
+[16-12-25 16:27:08.811][info] Got message:ChatMessage{chat=Local, author='carlinho', text='ta vendo nao as msg?'}.
+[16-12-25 16:27:08.811][info] Message ChatMessage{chat=Local, author='carlinho', text='ta vendo nao as msg?'} sent to chat (id = 1) members.
+[16-12-25 16:28:31.765][info] Got message:ChatMessage{chat=Local, author='carlinho', text='peguei n'}.
+[16-12-25 16:28:31.765][info] Message ChatMessage{chat=Local, author='carlinho', text='peguei n'} sent to chat (id = 1) members.
+[16-12-25 16:29:29.309][info] Got message:ChatMessage{chat=Local, author='carlinho', text='ta sem gas'}.
+[16-12-25 16:29:29.310][info] Message ChatMessage{chat=Local, author='carlinho', text='ta sem gas'} sent to chat (id = 1) members.
+[16-12-25 16:33:34.895][info] Player 0 disconnecting....
+[16-12-25 16:33:34.895][info] Disconnecting player 0 finished.
+[16-12-25 16:33:34.896][info] Player 0 disconnecting....
+[16-12-25 16:33:34.896][info] Disconnecting player 0 finished.
+[16-12-25 16:33:42.456][info] Player 4 disconnecting....
+[16-12-25 16:33:42.456][info] Disconnecting player 4 finished.
+[16-12-25 16:33:42.456][info] Player 4 disconnecting....
+[16-12-25 16:33:42.456][info] Disconnecting player 4 finished.

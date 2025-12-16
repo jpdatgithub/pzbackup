@@ -1,0 +1,16 @@
+[16-12-25 16:38:33.121][info] Start chat server initialization....
+[16-12-25 16:38:33.126][info] General chat has id = 0.
+[16-12-25 16:38:33.126][info] Say chat has id = 1.
+[16-12-25 16:38:33.126][info] Shout chat has id = 2.
+[16-12-25 16:38:33.126][info] Radio chat has id = 3.
+[16-12-25 16:38:33.126][info] Admin chat has id = 4.
+[16-12-25 16:38:33.126][info] Server chat has id = 5.
+[16-12-25 16:38:33.126][info] Chat server successfully initialized.
+[16-12-25 16:41:39.054][info] Player with id = '0' tries to connect.
+[16-12-25 16:41:39.054][info] Adding player '0' to chat server.
+[16-12-25 16:41:39.057][info] Player joined to default chats.
+[16-12-25 16:41:39.057][info] Player 0(0) joined to chat server successfully.
+[16-12-25 16:58:09.034][info] Player 0 disconnecting....
+[16-12-25 16:58:09.035][info] Disconnecting player 0 finished.
+[16-12-25 16:58:09.035][info] Player 0 disconnecting....
+[16-12-25 16:58:09.035][info] Disconnecting player 0 finished.

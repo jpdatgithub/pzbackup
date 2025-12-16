@@ -1,0 +1,23 @@
+[13-12-25 19:45:57.535][LOG] Safety: "Holanda" (11792,6786,0) restore true.
+[13-12-25 19:54:11.580][LOG] Safety: "Pilantra" (11792,6786,0) restore true.
+[13-12-25 20:03:07.576][LOG] Safety: "Holanda" (11834,6874,0) set true.
+[13-12-25 20:03:12.125][LOG] Safety: "Holanda" (11830,6881,0) set false.
+[13-12-25 20:03:30.797][LOG] Safety: "Holanda" (11831,6872,0) store true.
+[13-12-25 20:09:04.920][INFO] Combat: "Pilantra" (11748,6857,0) hit "Pilantra" (11747,6860,0) weapon="zombie" damage=-1.000000.
+[13-12-25 20:11:45.862][LOG] Safety: "Holanda" (11831,6872,0) restore true.
+[13-12-25 20:17:01.457][INFO] Combat: "Holanda" (11863,6880,0) hit "Holanda" (11863,6880,0) weapon="zombie" damage=-1.000000.
+[13-12-25 20:17:03.443][INFO] Combat: "Holanda" (11863,6880,0) hit "Holanda" (11863,6880,0) weapon="zombie" damage=-1.000000.
+[13-12-25 20:17:05.422][INFO] Combat: "Holanda" (11863,6880,0) hit "Holanda" (11863,6880,0) weapon="zombie" damage=-1.000000.
+[13-12-25 20:17:07.408][INFO] Combat: "Holanda" (11863,6880,0) hit "Holanda" (11863,6880,0) weapon="zombie" damage=-1.000000.
+[13-12-25 20:17:10.556][INFO] Combat: "Holanda" (11863,6880,0) hit "Holanda" (11863,6880,0) weapon="zombie" damage=-1.000000.
+[13-12-25 20:17:12.544][INFO] Combat: "Holanda" (11863,6880,0) hit "Holanda" (11863,6880,0) weapon="zombie" damage=-1.000000.
+[13-12-25 20:17:14.526][INFO] Combat: "Holanda" (11863,6880,0) hit "Holanda" (11863,6880,0) weapon="zombie" damage=-1.000000.
+[13-12-25 20:17:16.508][INFO] Combat: "Holanda" (11863,6880,0) hit "Holanda" (11863,6880,0) weapon="zombie" damage=-1.000000.
+[13-12-25 20:17:18.491][INFO] Combat: "Holanda" (11863,6880,0) hit "Holanda" (11863,6880,0) weapon="zombie" damage=-1.000000.
+[13-12-25 20:17:20.291][INFO] Combat: "Holanda" (11863,6880,0) hit "Holanda" (11863,6880,0) weapon="zombie" damage=-1.000000.
+[13-12-25 20:17:20.292][INFO] Combat: "Holanda" (11863,6880,0) hit "Holanda" (11863,6880,0) weapon="zombie" damage=-1.000000.
+[13-12-25 20:17:22.224][INFO] Combat: "Holanda" (11863,6880,0) hit "Holanda" (11863,6880,0) weapon="zombie" damage=-1.000000.
+[13-12-25 20:17:22.273][INFO] Combat: "Holanda" (11863,6880,0) hit "Holanda" (11863,6880,0) weapon="zombie" damage=-1.000000.
+[13-12-25 20:18:39.207][INFO] Combat: "Pilantra" (11761,6951,0) hit "Pilantra" (11764,6951,0) weapon="zombie" damage=-1.000000.
+[13-12-25 20:18:41.328][INFO] Combat: "Pilantra" (11761,6951,0) hit "Pilantra" (11764,6951,0) weapon="zombie" damage=-1.000000.
+[13-12-25 20:18:43.310][INFO] Combat: "Pilantra" (11763,6951,0) hit "Pilantra" (11763,6951,0) weapon="zombie" damage=-1.000000.

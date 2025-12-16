@@ -1,0 +1,396 @@
+[13-12-25 22:49:46.570][info] Start chat server initialization....
+[13-12-25 22:49:46.575][info] General chat has id = 0.
+[13-12-25 22:49:46.575][info] Say chat has id = 1.
+[13-12-25 22:49:46.575][info] Shout chat has id = 2.
+[13-12-25 22:49:46.575][info] Radio chat has id = 3.
+[13-12-25 22:49:46.577][info] Admin chat has id = 4.
+[13-12-25 22:49:46.577][info] Server chat has id = 5.
+[13-12-25 22:49:46.577][info] Chat server successfully initialized.
+[13-12-25 23:06:45.359][info] Player with id = '4' tries to connect.
+[13-12-25 23:06:45.365][info] Adding player '4' to chat server.
+[13-12-25 23:06:45.368][info] Player joined to default chats.
+[13-12-25 23:06:45.368][info] Player 4(4) joined to chat server successfully.
+[13-12-25 23:06:54.823][info] Got message:ChatMessage{chat=Local, author='Pilantra', text='HEY YOU!'}.
+[13-12-25 23:06:54.823][info] Message ChatMessage{chat=Local, author='Pilantra', text='HEY YOU!'} sent to chat (id = 2) members.
+[13-12-25 23:15:43.501][info] Player with id = '0' tries to connect.
+[13-12-25 23:15:43.501][info] Adding player '0' to chat server.
+[13-12-25 23:15:43.501][info] Player joined to default chats.
+[13-12-25 23:15:43.501][info] Player 0(0) joined to chat server successfully.
+[13-12-25 23:17:09.530][info] Got message:ChatMessage{chat=Local, author='Pilantra', text='OVER HERE!'}.
+[13-12-25 23:17:09.531][info] Message ChatMessage{chat=Local, author='Pilantra', text='OVER HERE!'} sent to chat (id = 2) members.
+[13-12-25 23:23:45.840][info] Player with id = '12' tries to connect.
+[13-12-25 23:23:45.840][info] Adding player '12' to chat server.
+[13-12-25 23:23:45.840][info] Player joined to default chats.
+[13-12-25 23:23:45.840][info] Player 12(12) joined to chat server successfully.
+[13-12-25 23:35:39.616][info] Player with id = '8' tries to connect.
+[13-12-25 23:35:39.616][info] Adding player '8' to chat server.
+[13-12-25 23:35:39.616][info] Player joined to default chats.
+[13-12-25 23:35:39.616][info] Player 8(8) joined to chat server successfully.
+[13-12-25 23:42:20.174][info] Got message:ChatMessage{chat=Local, author='Pilantra', text='HEY YOU!'}.
+[13-12-25 23:42:20.174][info] Message ChatMessage{chat=Local, author='Pilantra', text='HEY YOU!'} sent to chat (id = 2) members.
+[13-12-25 23:52:15.142][info] Got message:ChatMessage{chat=Local, author='Pilantra', text='pssst!'}.
+[13-12-25 23:52:15.148][info] Message ChatMessage{chat=Local, author='Pilantra', text='pssst!'} sent to chat (id = 2) members.
+[14-12-25 00:29:32.063][info] Player 0 disconnecting....
+[14-12-25 00:29:32.064][info] Disconnecting player 0 finished.
+[14-12-25 00:29:32.064][info] Player 0 disconnecting....
+[14-12-25 00:29:32.065][info] Disconnecting player 0 finished.
+[14-12-25 00:30:56.962][info] Player with id = '0' tries to connect.
+[14-12-25 00:30:56.962][info] Adding player '0' to chat server.
+[14-12-25 00:30:56.962][info] Player joined to default chats.
+[14-12-25 00:30:56.962][info] Player 0(0) joined to chat server successfully.
+[14-12-25 00:49:54.196][info] Got message:ChatMessage{chat=Local, author='Pilantra', text='HEY YOU!'}.
+[14-12-25 00:49:54.197][info] Message ChatMessage{chat=Local, author='Pilantra', text='HEY YOU!'} sent to chat (id = 2) members.
+[14-12-25 00:51:58.554][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='psst'}.
+[14-12-25 00:51:58.554][info] Message ChatMessage{chat=Local, author='alvaroadv', text='psst'} sent to chat (id = 2) members.
+[14-12-25 01:00:29.903][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 01:00:29.903][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 01:00:31.271][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 01:00:31.271][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 01:00:32.593][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 01:00:32.594][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 01:00:32.789][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 01:00:32.790][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 01:00:32.971][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 01:00:32.972][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 01:00:33.173][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 01:00:33.174][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 01:00:36.367][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 01:00:36.367][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 01:00:36.543][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 01:00:36.543][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 01:03:55.105][info] Player 12 disconnecting....
+[14-12-25 01:03:55.105][info] Disconnecting player 12 finished.
+[14-12-25 01:03:55.107][info] Player with id = '12' tries to connect.
+[14-12-25 01:03:55.107][info] Adding player '12' to chat server.
+[14-12-25 01:03:55.108][error] Player or connection is not found on server!.
+[14-12-25 01:03:55.108][error] player = null.
+[14-12-25 01:03:57.511][info] Player with id = '12' tries to connect.
+[14-12-25 01:03:57.511][info] Adding player '12' to chat server.
+[14-12-25 01:03:57.511][info] Player joined to default chats.
+[14-12-25 01:03:57.511][info] Player 12(12) joined to chat server successfully.
+[14-12-25 01:08:28.011][info] Player 12 disconnecting....
+[14-12-25 01:08:28.012][info] Disconnecting player 12 finished.
+[14-12-25 01:08:28.012][info] Player 12 disconnecting....
+[14-12-25 01:08:28.012][info] Disconnecting player 12 finished.
+[14-12-25 01:12:31.600][info] Player 0 disconnecting....
+[14-12-25 01:12:31.600][info] Disconnecting player 0 finished.
+[14-12-25 01:12:31.602][info] Player with id = '0' tries to connect.
+[14-12-25 01:12:31.602][info] Adding player '0' to chat server.
+[14-12-25 01:12:31.603][error] Player or connection is not found on server!.
+[14-12-25 01:12:31.603][error] player = null.
+[14-12-25 01:12:33.920][info] Player with id = '0' tries to connect.
+[14-12-25 01:12:33.920][info] Adding player '0' to chat server.
+[14-12-25 01:12:33.920][info] Player joined to default chats.
+[14-12-25 01:12:33.920][info] Player 0(0) joined to chat server successfully.
+[14-12-25 01:26:35.628][info] Player 8 disconnecting....
+[14-12-25 01:26:35.628][info] Disconnecting player 8 finished.
+[14-12-25 01:26:35.628][info] Player 8 disconnecting....
+[14-12-25 01:26:35.628][info] Disconnecting player 8 finished.
+[14-12-25 01:32:59.280][info] Player 0 disconnecting....
+[14-12-25 01:32:59.281][info] Disconnecting player 0 finished.
+[14-12-25 01:32:59.281][info] Player 0 disconnecting....
+[14-12-25 01:32:59.281][info] Disconnecting player 0 finished.
+[14-12-25 01:35:01.351][info] Player with id = '0' tries to connect.
+[14-12-25 01:35:01.351][info] Adding player '0' to chat server.
+[14-12-25 01:35:01.351][info] Player joined to default chats.
+[14-12-25 01:35:01.351][info] Player 0(0) joined to chat server successfully.
+[14-12-25 01:41:20.057][info] Player 0 disconnecting....
+[14-12-25 01:41:20.057][info] Disconnecting player 0 finished.
+[14-12-25 01:41:20.057][info] Player 0 disconnecting....
+[14-12-25 01:41:20.057][info] Disconnecting player 0 finished.
+[14-12-25 01:43:23.432][info] Player with id = '8' tries to connect.
+[14-12-25 01:43:23.432][info] Adding player '8' to chat server.
+[14-12-25 01:43:23.432][info] Player joined to default chats.
+[14-12-25 01:43:23.432][info] Player 8(8) joined to chat server successfully.
+[14-12-25 01:47:04.851][info] Player with id = '0' tries to connect.
+[14-12-25 01:47:04.852][info] Adding player '0' to chat server.
+[14-12-25 01:47:04.852][info] Player joined to default chats.
+[14-12-25 01:47:04.852][info] Player 0(0) joined to chat server successfully.
+[14-12-25 01:47:45.843][info] Player 0 disconnecting....
+[14-12-25 01:47:45.843][info] Disconnecting player 0 finished.
+[14-12-25 01:47:45.843][info] Player 0 disconnecting....
+[14-12-25 01:47:45.843][info] Disconnecting player 0 finished.
+[14-12-25 01:52:34.581][info] Player with id = '0' tries to connect.
+[14-12-25 01:52:34.581][info] Adding player '0' to chat server.
+[14-12-25 01:52:34.581][info] Player joined to default chats.
+[14-12-25 01:52:34.581][info] Player 0(0) joined to chat server successfully.
+[14-12-25 01:53:24.959][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 01:53:24.960][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 01:53:31.125][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 01:53:31.126][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 01:53:31.347][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 01:53:31.347][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 01:54:33.193][info] Player 0 disconnecting....
+[14-12-25 01:54:33.194][info] Disconnecting player 0 finished.
+[14-12-25 01:54:33.194][info] Player 0 disconnecting....
+[14-12-25 01:54:33.194][info] Disconnecting player 0 finished.
+[14-12-25 01:57:37.594][info] Player with id = '0' tries to connect.
+[14-12-25 01:57:37.594][info] Adding player '0' to chat server.
+[14-12-25 01:57:37.594][info] Player joined to default chats.
+[14-12-25 01:57:37.594][info] Player 0(0) joined to chat server successfully.
+[14-12-25 02:25:46.511][info] Player 0 disconnecting....
+[14-12-25 02:25:46.511][info] Disconnecting player 0 finished.
+[14-12-25 02:25:46.514][info] Player 0 disconnecting....
+[14-12-25 02:25:46.514][info] Disconnecting player 0 finished.
+[14-12-25 02:46:09.621][info] Player with id = '0' tries to connect.
+[14-12-25 02:46:09.621][info] Adding player '0' to chat server.
+[14-12-25 02:46:09.621][info] Player joined to default chats.
+[14-12-25 02:46:09.621][info] Player 0(0) joined to chat server successfully.
+[14-12-25 02:53:58.377][info] Got message:ChatMessage{chat=Local, author='Mabel', text='HEY!'}.
+[14-12-25 02:53:58.377][info] Message ChatMessage{chat=Local, author='Mabel', text='HEY!'} sent to chat (id = 2) members.
+[14-12-25 03:04:14.569][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:04:14.569][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:04:14.807][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:04:14.808][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:04:15.015][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:04:15.016][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:04:15.876][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:04:15.877][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:04:16.147][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:04:16.148][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:04:16.343][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:04:16.343][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:04:16.548][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:04:16.548][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:04:16.756][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:04:16.756][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:04:16.949][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:04:16.949][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:04:17.944][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:04:17.944][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:04:18.149][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:04:18.149][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:04:18.300][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:04:18.300][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:04:18.632][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:04:18.632][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:04:18.893][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:04:18.893][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:04:19.068][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:04:19.069][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:04:19.331][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:04:19.331][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:04:19.588][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:04:19.588][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:07.897][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:11:07.897][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:11:08.063][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:11:08.063][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:11:08.324][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:11:08.324][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:08.553][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:11:08.553][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:11:08.805][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:11:08.805][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:09.073][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:11:09.073][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:11:09.422][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:11:09.422][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:11:09.640][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:11:09.641][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:11:10.194][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:11:10.194][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:10.394][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:11:10.394][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:10.612][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:11:10.612][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:11.273][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:11:11.273][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:11:11.562][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:11:11.563][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:12.192][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:11:12.192][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:13.123][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:11:13.123][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:13.357][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:11:13.357][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:14.367][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:11:14.368][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:11:14.665][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:11:14.665][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:11:14.824][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:11:14.824][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:15.109][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:11:15.109][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:11:15.319][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:11:15.319][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:15.495][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:11:15.496][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:15.713][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:11:15.713][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:11:15.983][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:11:15.983][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:16.234][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:11:16.234][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:16.482][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:11:16.482][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:11:16.653][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:11:16.654][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:17.193][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:11:17.194][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:17.375][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:11:17.375][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:17.584][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:11:17.584][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:17.793][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:11:17.793][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:18.262][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:11:18.262][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:11:18.566][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:11:18.566][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:18.758][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:11:18.758][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:11:18.934][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:11:18.934][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:19.200][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:11:19.200][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:19.347][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:11:19.347][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:19.701][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:11:19.701][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:19.884][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:11:19.884][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:20.042][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:11:20.042][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:11:20.227][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:11:20.227][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:20.462][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:11:20.462][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:11:20.620][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:11:20.620][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:20.963][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:11:20.963][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:21.237][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:11:21.237][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:21.564][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:11:21.564][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:11:22.009][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:11:22.009][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:22.213][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:11:22.213][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:22.358][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:11:22.358][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:11:22.597][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:11:22.598][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:23.134][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:11:23.135][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:23.325][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:11:23.325][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:25.431][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:11:25.431][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:25.569][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:11:25.570][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:26.527][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:11:26.527][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:27.315][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:11:27.315][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:11:27.478][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:11:27.478][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:28.845][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:11:28.845][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:29.012][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:11:29.012][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:11:29.313][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:11:29.313][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:30.360][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:11:30.360][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:30.540][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:11:30.540][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:31.019][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:11:31.019][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:11:31.420][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:11:31.420][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:31.655][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:11:31.655][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:11:32.022][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:11:32.022][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:32.923][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:11:32.923][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:33.273][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:11:33.273][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:33.465][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:11:33.466][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:35.319][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:11:35.320][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:35.941][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:11:35.941][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:36.163][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:11:36.163][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:42.709][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:11:42.709][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:42.965][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:11:42.965][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:11:45.025][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:11:45.025][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:11:45.219][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:11:45.219][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:45.369][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:11:45.370][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:53.733][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:11:53.733][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:53.834][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:11:53.834][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:11:57.875][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:11:57.875][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:11:58.078][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:11:58.078][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:12:01.865][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:12:01.866][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:12:02.077][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:12:02.077][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:12:03.680][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:12:03.680][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:12:04.008][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:12:04.008][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:12:05.808][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:12:05.808][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:12:05.978][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:12:05.978][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:13:05.746][info] Got message:ChatMessage{chat=Local, author='Pilantra', text='HEY YOU!'}.
+[14-12-25 03:13:05.746][info] Message ChatMessage{chat=Local, author='Pilantra', text='HEY YOU!'} sent to chat (id = 2) members.
+[14-12-25 03:20:12.314][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:20:12.314][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:20:12.500][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI!'}.
+[14-12-25 03:20:12.500][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI!'} sent to chat (id = 2) members.
+[14-12-25 03:20:12.649][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:20:12.649][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:20:12.805][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'}.
+[14-12-25 03:20:12.805][info] Message ChatMessage{chat=Local, author='alvaroadv', text='EI, VOCÊ!'} sent to chat (id = 2) members.
+[14-12-25 03:20:12.968][info] Got message:ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'}.
+[14-12-25 03:20:12.968][info] Message ChatMessage{chat=Local, author='alvaroadv', text='AQUI!'} sent to chat (id = 2) members.
+[14-12-25 03:31:37.008][info] Player with id = '12' tries to connect.
+[14-12-25 03:31:37.008][info] Adding player '12' to chat server.
+[14-12-25 03:31:37.009][info] Player joined to default chats.
+[14-12-25 03:31:37.009][info] Player 12(12) joined to chat server successfully.
+[14-12-25 03:45:44.977][info] Player 12 disconnecting....
+[14-12-25 03:45:44.979][info] Disconnecting player 12 finished.
+[14-12-25 03:45:44.986][info] Player 12 disconnecting....
+[14-12-25 03:45:44.986][info] Disconnecting player 12 finished.
+[14-12-25 03:46:12.720][info] Player with id = '12' tries to connect.
+[14-12-25 03:46:12.720][info] Adding player '12' to chat server.
+[14-12-25 03:46:12.721][info] Player joined to default chats.
+[14-12-25 03:46:12.722][info] Player 12(12) joined to chat server successfully.
+[14-12-25 03:48:37.275][info] Got message:ChatMessage{chat=Local, author='Mabel', text='OVER HERE!'}.
+[14-12-25 03:48:37.276][info] Message ChatMessage{chat=Local, author='Mabel', text='OVER HERE!'} sent to chat (id = 2) members.
+[14-12-25 03:52:50.726][info] Got message:ChatMessage{chat=Local, author='Mabel', text='psst'}.
+[14-12-25 03:52:50.729][info] Message ChatMessage{chat=Local, author='Mabel', text='psst'} sent to chat (id = 2) members.
+[14-12-25 04:04:13.196][info] Got message:ChatMessage{chat=Local, author='Pilantra', text='HEY YOU!'}.
+[14-12-25 04:04:13.197][info] Message ChatMessage{chat=Local, author='Pilantra', text='HEY YOU!'} sent to chat (id = 2) members.
+[14-12-25 04:04:15.021][info] Got message:ChatMessage{chat=Local, author='Holanda', text='HEY!'}.
+[14-12-25 04:04:15.021][info] Message ChatMessage{chat=Local, author='Holanda', text='HEY!'} sent to chat (id = 2) members.
+[14-12-25 04:08:18.770][info] Player 4 disconnecting....
+[14-12-25 04:08:18.770][info] Disconnecting player 4 finished.
+[14-12-25 04:08:18.772][info] Player 4 disconnecting....
+[14-12-25 04:08:18.772][info] Disconnecting player 4 finished.
+[14-12-25 04:08:43.631][info] Player 12 disconnecting....
+[14-12-25 04:08:43.631][info] Disconnecting player 12 finished.
+[14-12-25 04:08:43.632][info] Player 12 disconnecting....
+[14-12-25 04:08:43.632][info] Disconnecting player 12 finished.
+[14-12-25 04:23:01.448][info] Player 0 disconnecting....
+[14-12-25 04:23:01.449][info] Disconnecting player 0 finished.
+[14-12-25 04:23:01.449][info] Player 0 disconnecting....
+[14-12-25 04:23:01.449][info] Disconnecting player 0 finished.
+[14-12-25 04:28:18.317][info] Player 8 disconnecting....
+[14-12-25 04:28:18.317][info] Disconnecting player 8 finished.
+[14-12-25 04:28:18.317][info] Player 8 disconnecting....
+[14-12-25 04:28:18.318][info] Disconnecting player 8 finished.

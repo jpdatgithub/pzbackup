@@ -1,0 +1,53 @@
+[13-12-25 23:06:45.374][LOG] Safety: "Pilantra" (12021,6914,0) restore true.
+[13-12-25 23:15:43.502][LOG] Safety: "joao" (5395,6056,0) restore true.
+[13-12-25 23:23:45.840][LOG] Safety: "Holanda" (12021,6914,0) restore true.
+[13-12-25 23:35:39.617][LOG] Safety: "alvaroadv" (5814,5316,0) restore true.
+[13-12-25 23:48:17.159][LOG] Safety: "alvaroadv" (5917,5272,0) set true.
+[13-12-25 23:48:19.638][LOG] Safety: "alvaroadv" (5921,5271,0) set false.
+[14-12-25 00:05:37.536][INFO] Combat: "Holanda" (11643,6865,0) hit "Holanda" (11643,6864,0) weapon="zombie" damage=-1.000000.
+[14-12-25 00:29:32.064][LOG] Safety: "joao" (5963,5379,0) store true.
+[14-12-25 00:30:56.963][LOG] Safety: "joao" (5963,5379,0) restore true.
+[14-12-25 00:30:58.503][INFO] Combat: "joao" (5963,5379,0) hit "joao" (5963,5379,0) weapon="zombie" damage=-1.000000.
+[14-12-25 00:30:58.655][INFO] Combat: "joao" (5963,5379,0) hit "joao" (5963,5379,0) weapon="zombie" damage=-1.000000.
+[14-12-25 00:30:59.870][INFO] Combat: "joao" (5963,5379,0) hit "joao" (5963,5379,0) weapon="zombie" damage=-1.000000.
+[14-12-25 00:56:27.763][INFO] Combat: "alvaroadv" (6081,5307,0) hit "alvaroadv" (6081,5307,0) weapon="zombie" damage=-1.000000.
+[14-12-25 01:00:45.892][INFO] Combat: "Holanda" (11383,6788,0) hit "Holanda" (11383,6787,0) weapon="zombie" damage=-1.000000.
+[14-12-25 01:03:57.512][LOG] Safety: "Holanda" (11792,6786,0) restore true.
+[14-12-25 01:07:26.106][INFO] Combat: "Holanda" (11761,6853,0) hit "Holanda" (11762,6853,0) weapon="zombie" damage=-1.000000.
+[14-12-25 01:08:24.377][INFO] Combat: "Holanda" (11716,6883,0) hit "Holanda" (11717,6884,0) weapon="zombie" damage=-1.000000.
+[14-12-25 01:08:24.544][INFO] Combat: "Holanda" (11720,6887,0) hit "Holanda" (11717,6884,0) weapon="zombie" damage=-1.000000.
+[14-12-25 01:08:25.159][INFO] Combat: "Holanda" (11722,6885,0) hit "Holanda" (11717,6884,0) weapon="zombie" damage=-1.000000.
+[14-12-25 01:10:10.205][INFO] Combat: "joao" (6373,5328,0) hit "joao" (6374,5328,0) weapon="zombie" damage=-1.000000.
+[14-12-25 01:10:11.740][INFO] Combat: "joao" (6373,5328,0) hit "joao" (6373,5328,0) weapon="zombie" damage=-1.000000.
+[14-12-25 01:10:12.189][INFO] Combat: "joao" (6373,5328,0) hit "joao" (6373,5328,0) weapon="zombie" damage=-1.000000.
+[14-12-25 01:10:13.134][INFO] Combat: "joao" (6373,5328,0) hit "joao" (6373,5328,0) weapon="zombie" damage=-1.000000.
+[14-12-25 01:10:14.172][INFO] Combat: "joao" (6373,5328,0) hit "joao" (6373,5328,0) weapon="zombie" damage=-1.000000.
+[14-12-25 01:10:15.222][INFO] Combat: "joao" (6373,5328,0) hit "joao" (6373,5328,0) weapon="zombie" damage=-1.000000.
+[14-12-25 01:10:15.555][INFO] Combat: "joao" (6373,5328,0) hit "joao" (6373,5328,0) weapon="zombie" damage=-1.000000.
+[14-12-25 01:10:16.572][INFO] Combat: "joao" (6373,5328,0) hit "joao" (6373,5328,0) weapon="zombie" damage=-1.000000.
+[14-12-25 01:10:18.705][INFO] Combat: "joao" (6373,5329,0) hit "joao" (6373,5328,0) weapon="zombie" damage=-1.000000.
+[14-12-25 01:10:18.706][INFO] Combat: "joao" (6373,5328,0) hit "joao" (6373,5328,0) weapon="zombie" damage=-1.000000.
+[14-12-25 01:12:33.920][LOG] Safety: "joao" (11908,6949,0) restore true.
+[14-12-25 01:26:35.628][LOG] Safety: "alvaroadv" (6368,5330,-1) store true.
+[14-12-25 01:32:59.281][LOG] Safety: "joao" (11467,6925,0) store true.
+[14-12-25 01:35:01.352][LOG] Safety: "joao" (11467,6925,0) restore true.
+[14-12-25 01:41:20.057][LOG] Safety: "joao" (11834,6873,0) store true.
+[14-12-25 01:43:23.433][LOG] Safety: "alvaroadv" (6368,5330,-1) restore true.
+[14-12-25 01:47:04.852][LOG] Safety: "joao" (11834,6873,0) restore true.
+[14-12-25 01:47:45.843][LOG] Safety: "joao" (11836,6875,0) store true.
+[14-12-25 01:52:34.582][LOG] Safety: "Mabel" (11946,6885,0) restore true.
+[14-12-25 01:54:33.194][LOG] Safety: "Mabel" (11946,6885,0) store true.
+[14-12-25 01:57:37.594][LOG] Safety: "Mabel" (11946,6885,0) restore true.
+[14-12-25 02:25:46.514][LOG] Safety: "Mabel" (10894,7060,0) store true.
+[14-12-25 02:33:57.493][LOG] Safety: "Pilantra" (11865,6990,-1) set true.
+[14-12-25 02:34:15.491][LOG] Safety: "Pilantra" (11864,6986,0) set false.
+[14-12-25 02:46:09.622][LOG] Safety: "Mabel" (10894,7060,0) restore true.
+[14-12-25 03:20:08.946][INFO] Combat: "Pilantra" (11308,6852,0) hit "Pilantra" (11309,6851,0) weapon="zombie" damage=-1.000000.
+[14-12-25 03:31:37.009][LOG] Safety: "Holanda" (11640,6877,0) restore true.
+[14-12-25 03:45:44.986][LOG] Safety: "Holanda" (11809,6901,0) store true.
+[14-12-25 03:46:12.722][LOG] Safety: "Holanda" (11809,6901,0) restore true.
+[14-12-25 03:49:24.841][INFO] Combat: "Holanda" (11564,6807,0) hit "Holanda" (11564,6806,0) weapon="zombie" damage=-1.000000.
+[14-12-25 04:08:18.772][LOG] Safety: "Pilantra" (11247,6835,0) store true.
+[14-12-25 04:08:43.632][LOG] Safety: "Holanda" (11248,6837,0) store true.
+[14-12-25 04:23:01.449][LOG] Safety: "Mabel" (11246,6830,0) store true.
+[14-12-25 04:28:18.317][LOG] Safety: "alvaroadv" (11245,6830,1) store true.

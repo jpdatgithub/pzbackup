@@ -1,0 +1,2 @@
+[14-12-25 01:21:02.510] 76561198062281964 "alvaroadv" removed Barricade (carpentry_01_8) at 6333,5375,0.
+[14-12-25 02:07:07.326] 76561198062281964 "alvaroadv" removed Barricade (carpentry_01_0) at 6288,5421,0.

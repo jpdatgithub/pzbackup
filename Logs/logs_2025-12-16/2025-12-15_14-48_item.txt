@@ -1,0 +1,7 @@
+[15-12-25 20:14:44.465] 76561197989990757 "Holanda" floor +1 8157,11677,-1 [Base.FirstAidKit].
+[15-12-25 22:59:45.930] 76561198067413297 "Pilantra" floor +1 10084,7403,0 [Base.Dung_Pig].
+[15-12-25 23:23:23.034] 76561198067413297 "Pilantra" floor +1 9905,7694,0 [Base.Dung_Cow].
+[15-12-25 23:25:00.820] 76561198067413297 "Pilantra" floor +1 10439,7391,0 [Base.Dung_Chicken].
+[15-12-25 23:25:00.829] 76561198067413297 "Pilantra" floor +1 10445,7395,0 [Base.ChickenFeather].
+[15-12-25 23:25:00.831] 76561198067413297 "Pilantra" floor +1 10453,7389,0 [Base.Dung_Chicken].
+[15-12-25 23:25:00.833] 76561198067413297 "Pilantra" floor +1 10447,7390,0 [Base.Dung_Chicken].

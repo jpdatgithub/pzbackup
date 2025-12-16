@@ -1,0 +1,9 @@
+[16-12-25 15:53:45.993] 76561198071592324 "carlinho" floor +1 11717,6737,0 [Base.UnusableWood].
+[16-12-25 15:53:45.995] 76561198071592324 "carlinho" floor +1 11717,6737,0 [Base.UnusableWood].
+[16-12-25 15:56:05.037] 76561198071592324 "carlinho" floor +1 11719,6737,0 [Base.UnusableWood].
+[16-12-25 15:56:05.038] 76561198071592324 "carlinho" floor +1 11719,6737,0 [Base.Nails].
+[16-12-25 15:56:05.042] 76561198071592324 "carlinho" floor +1 11718,6737,0 [Base.UnusableWood].
+[16-12-25 15:56:05.043] 76561198071592324 "carlinho" floor +1 11718,6737,0 [Base.UnusableWood].
+[16-12-25 15:56:35.882] 76561198071592324 "carlinho" floor +1 11714,6734,0 [Base.UnusableWood].
+[16-12-25 15:56:35.884] 76561198071592324 "carlinho" floor +1 11714,6734,0 [Base.UnusableWood].
+[16-12-25 15:56:35.886] 76561198071592324 "carlinho" floor +1 11714,6734,0 [Base.Nails].

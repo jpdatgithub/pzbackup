@@ -1,0 +1,6 @@
+[16-12-25 15:36:33.000][LOG] Safety: "Mabel" (11135,6853,-1) restore true.
+[16-12-25 15:36:38.766][LOG] Safety: "carlinho" (11904,6725,0) restore true.
+[16-12-25 16:21:11.133][LOG] Safety: "carlinho" (11413,6895,0) set true.
+[16-12-25 16:25:23.458][LOG] Safety: "carlinho" (11459,6899,0) set false.
+[16-12-25 16:33:34.896][LOG] Safety: "carlinho" (11136,6848,1) store true.
+[16-12-25 16:33:42.456][LOG] Safety: "Mabel" (11137,6849,0) store true.

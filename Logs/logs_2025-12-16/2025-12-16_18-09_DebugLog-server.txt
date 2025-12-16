@@ -1,0 +1,25 @@
+[16-12-25 18:09:51.024] LOG  : General      f:0, t:1765908590951, st:1,756,909> version=42.13.0 023d7701b1bf15c4d00eaae46b4387b1fd11176f 2025-12-11 08:13:47 (ZB) demo=false.
+[16-12-25 18:09:51.024] LOG  : General      f:0, t:1765908591024, st:1,756,979> revision=023d7701b1bf15c4d00eaae46b4387b1fd11176f date=2025-12-11 time=08:13:47 (ZB).
+[16-12-25 18:09:51.025] LOG  : General      f:0, t:1765908591025, st:1,756,980> Logs configuration:.
+[16-12-25 18:09:51.026] LOG  : General      f:0, t:1765908591025, st:1,756,980>      General: General.
+[16-12-25 18:09:51.026] LOG  : General      f:0, t:1765908591026, st:1,756,981>          Lua: General.
+[16-12-25 18:09:51.027] LOG  : General      f:0, t:1765908591027, st:1,756,982>          Mod: General.
+[16-12-25 18:09:51.027] LOG  : General      f:0, t:1765908591027, st:1,756,982>  Multiplayer: General.
+[16-12-25 18:09:51.027] LOG  : General      f:0, t:1765908591027, st:1,756,982>      Default: Warning.
+[16-12-25 18:09:51.034] LOG  : General      f:0, t:1765908591034, st:1,756,989> checking server WorldVersion in map_t.bin.
+[16-12-25 18:09:51.037] LOG  : General      f:0, t:1765908591037, st:1,756,992> Loading networking libraries....
+[16-12-25 18:09:51.038] LOG  : General      f:0, t:1765908591037, st:1,756,993> Loading steam_api....
+[16-12-25 18:09:51.038] LOG  : General      f:0, t:1765908591038, st:1,756,993> Loading RakNet64....
+[16-12-25 18:09:51.040] LOG  : General      f:0, t:1765908591040, st:1,756,995> Loading ZNetJNI64....
+[16-12-25 18:09:51.044] LOG  : General      f:0, t:1765908591044, st:1,756,999> SteamUtils initialised successfully.
+[16-12-25 18:09:54.305] LOG  : General      f:0, t:1765908594304, st:1,760,260> LightingFPS set to 15.
+[16-12-25 18:09:54.463] LOG  : General      f:0, t:1765908594463, st:1,760,418> Waiting for response from Steam servers.
+[16-12-25 18:12:08.922] LOG  : General      f:0, t:1765908728922, st:1,894,877> Failed to connect to Steam servers.
+[16-12-25 18:12:08.927] LOG  : General      f:0, t:1765908728927, st:1,894,882> Shutdown handling started.
+[16-12-25 18:12:08.928] LOG  : Network      f:0, t:1765908728928, st:1,894,883> Server exited.
+[16-12-25 18:12:08.938] LOG  : General      f:0, t:1765908728938, st:1,894,893> Exception in thread "Thread-0" .
+[16-12-25 18:12:08.939] LOG  : General      f:0, t:1765908728939, st:1,894,894> java.lang.NullPointerException: Cannot invoke "zombie.iso.IsoMetaGrid.save()" because "this.grid" is null.
+[16-12-25 18:12:08.939] LOG  : General      f:0, t:1765908728939, st:1,894,894> 	at zombie.network.ServerMap.SaveAll(ServerMap.java:75).
+[16-12-25 18:12:08.940] LOG  : General      f:0, t:1765908728940, st:1,894,895> 	at zombie.network.ServerMap.QueuedSaveAll(ServerMap.java:696).
+[16-12-25 18:12:08.940] LOG  : General      f:0, t:1765908728940, st:1,894,895> 	at zombie.network.ServerMap.QueuedQuit(ServerMap.java:664).
+[16-12-25 18:12:08.941] LOG  : General      f:0, t:1765908728941, st:1,894,896> 	at zombie.network.GameServer$1.run(GameServer.java:374).

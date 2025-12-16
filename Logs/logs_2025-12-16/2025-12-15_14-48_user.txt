@@ -1,0 +1,175 @@
+[15-12-25 15:54:00.373] Connection add index=0 guid=409261454854 id=null.
+[15-12-25 15:54:02.123] 76561198067413297 "Pilantra" attempting to join.
+[15-12-25 15:54:02.126] 76561198067413297 "Pilantra" allowed to join.
+[15-12-25 15:54:09.321] 76561198067413297 "Pilantra" attempting to join used queue.
+[15-12-25 15:54:30.685] player Pilantra loading time was: 20841 ms.
+[15-12-25 15:54:33.177] 76561198067413297 "Pilantra" fully connected (11133,6849,0).
+[15-12-25 16:01:37.363] Connection disconnect index=0 guid=409261454854 id=76561198067413297.
+[15-12-25 16:01:37.364] Connection remove index=0 guid=409261454854 id=76561198067413297.
+[15-12-25 16:01:37.381] 76561198067413297 "Pilantra" disconnected player (11139,6852,0).
+[15-12-25 16:09:27.985] Connection add index=0 guid=1103381910855087958 id=null.
+[15-12-25 16:09:29.845] 76561198076155989 "Mabel" attempting to join.
+[15-12-25 16:09:29.846] 76561198076155989 "Mabel" allowed to join.
+[15-12-25 16:09:42.156] 76561198076155989 "Mabel" attempting to join used queue.
+[15-12-25 16:10:29.018] player Mabel loading time was: 43336 ms.
+[15-12-25 16:10:30.914] 76561198076155989 "Mabel" fully connected (11138,6851,1).
+[15-12-25 16:39:01.144] Connection disconnect index=0 guid=1103381910855087958 id=76561198076155989.
+[15-12-25 16:39:01.148] Connection remove index=0 guid=1103381910855087958 id=76561198076155989.
+[15-12-25 16:39:01.160] 76561198076155989 "Mabel" disconnected player (11137,6849,1).
+[15-12-25 16:49:42.894] Connection add index=0 guid=535928667337381938 id=null.
+[15-12-25 16:49:45.042] 76561199471596615 "João" attempting to join.
+[15-12-25 16:49:45.049] access denied: user "João" reason "NonAsciiCharacters".
+[15-12-25 16:49:45.049] Connection disconnect index=0 guid=535928667337381938 id=76561199471596615.
+[15-12-25 16:49:45.050] Connection remove index=0 guid=535928667337381938 id=76561199471596615.
+[15-12-25 16:51:45.960] Connection add index=0 guid=535928667337381938 id=null.
+[15-12-25 16:51:47.781] 76561199471596615 "Joao" attempting to join.
+[15-12-25 16:51:47.782] 76561199471596615 "Joao" allowed to join.
+[15-12-25 17:02:15.346] Connection disconnect index=0 guid=535928667337381938 id=76561199471596615.
+[15-12-25 17:02:15.348] Connection remove index=0 guid=535928667337381938 id=76561199471596615.
+[15-12-25 18:20:44.923] Connection add index=0 guid=103582801464681749 id=null.
+[15-12-25 18:20:46.761] 76561198076155989 "Mabel" attempting to join.
+[15-12-25 18:20:46.762] 76561198076155989 "Mabel" allowed to join.
+[15-12-25 18:20:58.646] 76561198076155989 "Mabel" attempting to join used queue.
+[15-12-25 18:21:15.653] player Mabel loading time was: 16423 ms.
+[15-12-25 18:21:17.674] 76561198076155989 "Mabel" fully connected (11137,6849,1).
+[15-12-25 18:33:30.916] Connection add index=1 guid=157626309399949715 id=null.
+[15-12-25 18:33:32.822] 76561198059441285 "GawkGawkGawk" attempting to join.
+[15-12-25 18:33:32.823] 76561198059441285 "GawkGawkGawk" allowed to join.
+[15-12-25 18:33:40.912] 76561198059441285 "GawkGawkGawk" attempting to join used queue.
+[15-12-25 18:34:14.174] player GawkGawkGawk loading time was: 31485 ms.
+[15-12-25 18:34:16.766] 76561198059441285 "GawkGawkGawk" fully connected (11142,6850,0).
+[15-12-25 18:42:04.242] Connection add index=2 guid=4504018725380610 id=null.
+[15-12-25 18:42:06.066] 76561198067413297 "Pilantra" attempting to join.
+[15-12-25 18:42:06.067] 76561198067413297 "Pilantra" allowed to join.
+[15-12-25 18:42:13.142] 76561198067413297 "Pilantra" attempting to join used queue.
+[15-12-25 18:42:45.328] player Pilantra loading time was: 30362 ms.
+[15-12-25 18:43:40.578] 76561198067413297 "Pilantra" fully connected (11139,6852,0).
+[15-12-25 18:55:52.789] Connection disconnect index=2 guid=4504018725380610 id=76561198067413297.
+[15-12-25 18:55:52.789] Connection remove index=2 guid=4504018725380610 id=76561198067413297.
+[15-12-25 18:55:52.802] 76561198067413297 "Pilantra" disconnected player (11138,6851,0).
+[15-12-25 19:01:52.223] Connection add index=2 guid=4504018725380610 id=null.
+[15-12-25 19:01:54.153] 76561198067413297 "Pilantra" attempting to join.
+[15-12-25 19:01:54.154] 76561198067413297 "Pilantra" allowed to join.
+[15-12-25 19:02:00.548] 76561198067413297 "Pilantra" attempting to join used queue.
+[15-12-25 19:02:08.351] player Pilantra loading time was: 7395 ms.
+[15-12-25 19:02:17.561] 76561198067413297 "Pilantra" fully connected (11138,6851,0).
+[15-12-25 19:08:11.029] Connection disconnect index=1 guid=157626309399949715 id=76561198059441285.
+[15-12-25 19:08:11.035] Connection remove index=1 guid=157626309399949715 id=76561198059441285.
+[15-12-25 19:08:11.046] 76561198059441285 "GawkGawkGawk" disconnected player (11129,6852,0).
+[15-12-25 19:24:32.771] Connection add index=1 guid=157626309399949715 id=null.
+[15-12-25 19:24:34.578] 76561198059441285 "GawkGawkGawk" attempting to join.
+[15-12-25 19:24:34.579] 76561198059441285 "GawkGawkGawk" allowed to join.
+[15-12-25 19:24:42.751] 76561198059441285 "GawkGawkGawk" attempting to join used queue.
+[15-12-25 19:24:55.886] player GawkGawkGawk loading time was: 12815 ms.
+[15-12-25 19:25:03.563] 76561198059441285 "GawkGawkGawk" fully connected (11129,6852,0).
+[15-12-25 19:46:48.749] Connection disconnect index=0 guid=103582801464681749 id=76561198076155989.
+[15-12-25 19:46:48.752] Connection remove index=0 guid=103582801464681749 id=76561198076155989.
+[15-12-25 19:46:48.764] 76561198076155989 "Mabel" disconnected player (11145,6852,0).
+[15-12-25 19:47:19.753] Connection add index=0 guid=716072719551105104 id=null.
+[15-12-25 19:47:21.451] 76561197989990757 "Holanda" attempting to join.
+[15-12-25 19:47:21.452] 76561197989990757 "Holanda" allowed to join.
+[15-12-25 19:49:17.767] 76561197989990757 "Holanda" attempting to join used queue.
+[15-12-25 19:49:41.068] player Holanda loading time was: 21899 ms.
+[15-12-25 19:49:45.091] 76561197989990757 "Holanda" fully connected (8215,11677,0).
+[15-12-25 19:55:59.380] Connection disconnect index=1 guid=157626309399949715 id=76561198059441285.
+[15-12-25 19:55:59.384] Connection remove index=1 guid=157626309399949715 id=76561198059441285.
+[15-12-25 19:55:59.396] 76561198059441285 "GawkGawkGawk" disconnected player (11133,6852,0).
+[15-12-25 20:02:11.409] Connection add index=1 guid=103582801464681749 id=null.
+[15-12-25 20:02:13.258] 76561198076155989 "Mabel" attempting to join.
+[15-12-25 20:02:13.259] 76561198076155989 "Mabel" allowed to join.
+[15-12-25 20:02:24.658] 76561198076155989 "Mabel" attempting to join used queue.
+[15-12-25 20:02:32.730] player Mabel loading time was: 7646 ms.
+[15-12-25 20:02:41.780] 76561198076155989 "Mabel" fully connected (11145,6852,0).
+[15-12-25 20:32:40.109] Connection disconnect index=0 guid=716072719551105104 id=76561197989990757.
+[15-12-25 20:32:40.111] Connection remove index=0 guid=716072719551105104 id=76561197989990757.
+[15-12-25 20:32:40.123] 76561197989990757 "Holanda" disconnected player (8066,11704,0).
+[15-12-25 20:38:43.206] Connection add index=0 guid=846677111839942776 id=null.
+[15-12-25 20:38:45.073] 76561197989990757 "Holanda" attempting to join.
+[15-12-25 20:38:45.073] 76561197989990757 "Holanda" allowed to join.
+[15-12-25 20:38:50.435] 76561197989990757 "Holanda" attempting to join used queue.
+[15-12-25 20:39:01.794] player Holanda loading time was: 11014 ms.
+[15-12-25 20:39:03.248] 76561197989990757 "Holanda" fully connected (8066,11704,0).
+[15-12-25 20:41:13.378] Connection disconnect index=1 guid=103582801464681749 id=76561198076155989.
+[15-12-25 20:41:13.381] Connection remove index=1 guid=103582801464681749 id=76561198076155989.
+[15-12-25 20:41:13.393] 76561198076155989 "Mabel" disconnected player (11135,6850,1).
+[15-12-25 20:44:12.045] Connection disconnect index=2 guid=4504018725380610 id=76561198067413297.
+[15-12-25 20:44:12.048] Connection remove index=2 guid=4504018725380610 id=76561198067413297.
+[15-12-25 20:44:12.060] 76561198067413297 "Pilantra" disconnected player (11140,6852,0).
+[15-12-25 20:46:03.248] Connection disconnect index=0 guid=846677111839942776 id=76561197989990757.
+[15-12-25 20:46:03.248] Connection remove index=0 guid=846677111839942776 id=76561197989990757.
+[15-12-25 20:46:03.260] 76561197989990757 "Holanda" disconnected player (8168,11635,1).
+[15-12-25 21:27:59.843] Connection add index=0 guid=1080864295422404628 id=null.
+[15-12-25 21:28:01.670] 76561197989990757 "Holanda" attempting to join.
+[15-12-25 21:28:01.671] 76561197989990757 "Holanda" allowed to join.
+[15-12-25 21:28:06.292] 76561197989990757 "Holanda" attempting to join used queue.
+[15-12-25 21:28:17.345] player Holanda loading time was: 10659 ms.
+[15-12-25 21:28:18.545] 76561197989990757 "Holanda" fully connected (8168,11635,1).
+[15-12-25 21:46:21.656] user Holanda died at (8071,11726,0) (non pvp).
+[15-12-25 21:47:52.897] 76561197989990757 "Holanda" disconnected player (8071,11727,0).
+[15-12-25 21:47:55.264] 76561197989990757 "Holanda" fully connected (8215,11677,0).
+[15-12-25 22:26:05.950] Connection add index=1 guid=4504018725380610 id=null.
+[15-12-25 22:26:07.770] 76561198067413297 "Pilantra" attempting to join.
+[15-12-25 22:26:07.771] 76561198067413297 "Pilantra" allowed to join.
+[15-12-25 22:26:15.149] 76561198067413297 "Pilantra" attempting to join used queue.
+[15-12-25 22:26:23.517] player Pilantra loading time was: 7943 ms.
+[15-12-25 22:26:28.116] 76561198067413297 "Pilantra" fully connected (11140,6852,0).
+[15-12-25 22:28:21.739] Connection add index=2 guid=306244779387214235 id=null.
+[15-12-25 22:28:23.559] 76561198110700070 "Diniz" attempting to join.
+[15-12-25 22:28:23.560] 76561198110700070 "Diniz" allowed to join.
+[15-12-25 22:31:10.336] 76561198110700070 "Diniz" attempting to join used queue.
+[15-12-25 22:31:44.940] player Diniz loading time was: 31948 ms.
+[15-12-25 22:31:47.754] 76561198110700070 "Diniz" fully connected (8215,11677,0).
+[15-12-25 23:38:08.775] Connection add index=3 guid=635007576191547438 id=null.
+[15-12-25 23:38:10.594] 76561198076155989 "drkbraw" attempting to join.
+[15-12-25 23:38:10.597] 76561198076155989 "drkbraw" allowed to join.
+[15-12-25 23:38:22.407] 76561198076155989 "drkbraw" attempting to join used queue.
+[15-12-25 23:39:08.459] player drkbraw loading time was: 43215 ms.
+[15-12-25 23:39:12.745] 76561198076155989 "drkbraw" fully connected (11137,6852,0).
+[15-12-25 23:39:54.263] Connection disconnect index=3 guid=635007576191547438 id=76561198076155989.
+[15-12-25 23:39:54.264] Connection remove index=3 guid=635007576191547438 id=76561198076155989.
+[15-12-25 23:39:54.277] 76561198076155989 "drkbraw" disconnected player (11134,6857,0).
+[15-12-25 23:40:15.626] Connection add index=3 guid=635007576191547438 id=null.
+[15-12-25 23:40:17.393] 76561198076155989 "Mabel" attempting to join.
+[15-12-25 23:40:17.395] 76561198076155989 "Mabel" allowed to join.
+[15-12-25 23:40:28.311] 76561198076155989 "Mabel" attempting to join used queue.
+[15-12-25 23:40:38.669] player Mabel loading time was: 9952 ms.
+[15-12-25 23:41:52.649] 76561198076155989 "Mabel" fully connected (11135,6850,1).
+[16-12-25 00:05:17.134] Connection disconnect index=2 guid=306244779387214235 id=76561198110700070.
+[16-12-25 00:05:17.138] Connection remove index=2 guid=306244779387214235 id=76561198110700070.
+[16-12-25 00:05:17.164] 76561198110700070 "Diniz" disconnected player (8150,11742,0).
+[16-12-25 00:05:39.408] Connection disconnect index=0 guid=1080864295422404628 id=76561197989990757.
+[16-12-25 00:05:39.409] Connection remove index=0 guid=1080864295422404628 id=76561197989990757.
+[16-12-25 00:05:39.421] 76561197989990757 "Holanda" disconnected player (8137,11734,1).
+[16-12-25 02:03:42.632] Connection add index=0 guid=184647986106065871 id=null.
+[16-12-25 02:03:44.445] 76561197989990757 "Holanda" attempting to join.
+[16-12-25 02:03:44.451] 76561197989990757 "Holanda" allowed to join.
+[16-12-25 02:03:49.222] 76561197989990757 "Holanda" attempting to join used queue.
+[16-12-25 02:04:11.178] player Holanda loading time was: 20632 ms.
+[16-12-25 02:04:13.953] 76561197989990757 "Holanda" fully connected (8137,11734,1).
+[16-12-25 02:06:21.636] Connection add index=2 guid=441352868138970923 id=null.
+[16-12-25 02:06:23.447] 76561198062281964 "alvaroadv" attempting to join.
+[16-12-25 02:06:23.447] 76561198062281964 "alvaroadv" allowed to join.
+[16-12-25 02:06:40.682] 76561198062281964 "alvaroadv" attempting to join used queue.
+[16-12-25 02:07:51.246] player alvaroadv loading time was: 66696 ms.
+[16-12-25 02:09:10.253] 76561198062281964 "alvaroadv" fully connected (10742,6999,0).
+[16-12-25 02:22:33.040] Connection disconnect index=2 guid=441352868138970923 id=76561198062281964.
+[16-12-25 02:22:33.043] Connection remove index=2 guid=441352868138970923 id=76561198062281964.
+[16-12-25 02:22:33.057] 76561198062281964 "alvaroadv" disconnected player (10703,7067,0).
+[16-12-25 02:23:39.727] Connection add index=2 guid=860187634567484887 id=null.
+[16-12-25 02:23:41.539] 76561198062281964 "alvaroadv" attempting to join.
+[16-12-25 02:23:41.540] 76561198062281964 "alvaroadv" allowed to join.
+[16-12-25 02:23:58.430] 76561198062281964 "alvaroadv" attempting to join used queue.
+[16-12-25 02:24:48.342] player alvaroadv loading time was: 48955 ms.
+[16-12-25 02:24:51.413] 76561198062281964 "alvaroadv" fully connected (10703,7067,0).
+[16-12-25 02:29:03.836] Connection disconnect index=1 guid=4504018725380610 id=76561198067413297.
+[16-12-25 02:29:03.842] Connection remove index=1 guid=4504018725380610 id=76561198067413297.
+[16-12-25 02:29:03.855] 76561198067413297 "Pilantra" disconnected player (11138,6851,0).
+[16-12-25 02:32:06.846] Connection disconnect index=3 guid=635007576191547438 id=76561198076155989.
+[16-12-25 02:32:06.848] Connection remove index=3 guid=635007576191547438 id=76561198076155989.
+[16-12-25 02:32:06.859] 76561198076155989 "Mabel" disconnected player (11135,6853,-1).
+[16-12-25 02:36:46.175] Connection disconnect index=2 guid=860187634567484887 id=76561198062281964.
+[16-12-25 02:36:46.177] Connection remove index=2 guid=860187634567484887 id=76561198062281964.
+[16-12-25 02:36:46.189] 76561198062281964 "alvaroadv" disconnected player (11143,6849,0).
+[16-12-25 03:20:27.440] Connection disconnect index=0 guid=184647986106065871 id=76561197989990757.
+[16-12-25 03:20:27.442] Connection remove index=0 guid=184647986106065871 id=76561197989990757.
+[16-12-25 03:20:27.454] 76561197989990757 "Holanda" disconnected player (8153,11741,0).

@@ -1,0 +1,3 @@
+[16-12-25 19:23:44.119] Connection add index=0 guid=288230476264871738 id=null.
+[16-12-25 19:23:45.898] 76561198076155989 "Mabel" attempting to join.
+[16-12-25 19:23:45.901] 76561198076155989 "Mabel" allowed to join.

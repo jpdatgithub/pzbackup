@@ -1,0 +1,2 @@
+[16-12-25 16:41:39.064][LOG] Safety: "Mabel" (11137,6849,0) restore true.
+[16-12-25 16:58:09.035][LOG] Safety: "Mabel" (11129,6856,0) store true.
